@@ -1,0 +1,25 @@
+Create an exquisite photoreal five-second motion shot. One submission only, standalone Python 3.11 code only. No tools, Markdown, external calls, assets, I/O or overlays. Allowed imports math, random, numpy as np, cv2. Seed 17. Aim for ~2650 source tokens. Keep renders efficient. No invented branding.
+Studio V16 calls scene(i,s) then shade(i,rgb,depth,ids,project) at i=0..119 (24fps, 1024 square, Z up, z=0 floor). Build real 3D geometry, coherent contacts, silhouettes and attached joints. Keep intrinsic markings, small functional details and support visible. Think through extreme poses. Spend effort on the motion and the hero object. Limit scenery, use few materials, loops, n=8 for small parts, group meshes, aim <25k triangles. Cache static textures. Frames independent.
+s.camera(eye=(2.3,-12,5.55),target=(0,0,1.72),span=5.32) # ortho width, far nonvertical eye
+s.stage('283949') # studio sweep, or None for custom background
+s.box(center,size_xyz,color,**kw) # full extents
+s.ball(center,radius,color,**kw) # scalar or xyz radii
+s.cyl(center,radius,height,color,**kw) # Z axis
+s.ring(center,major_radius,minor_radius,color,**kw) # XY
+s.rod(start,end,radius,color,**kw)
+s.tube(points_xyz,radius,color,**kw)
+s.mesh(vertices_xyz,triangle_indices,color,**kw)
+Six digit hex colors. Only kw: tag=1 integer 1..65534, metal=0., rough=.36, wax=False, emit=0. up to 8, rot=(0,0,0) XYZ Euler degrees for box/ball/cyl/ring, n=24 rounded shapes, bevel=.015 box, smooth=True mesh. Native shadows, reflection and defocus.
+Optional helpers (only named arguments shown):
+s.fastener(point,normal,radius,color='b8b6aa')
+s.blade(base,tip,width,color,normal=(0,-1,0),curl=.12,vein=True) # tapered leaf
+s.sleeve(a,b,outer,inner,color,metal=.5,rough=.3)
+s.plane(color='315648',grain=.02) # flat matte table replaces sweep
+s.backdrop(dark='173c2c',light='c3d682',seed=17) # canopy
+s.focus(point,amount=1.)
+s.plume(source,age,height,wind=0.,spread=1.,density=1.,curl=1.,duration=None) # optional drifting smoke after shade; source XYZ, age seconds from onset, height world units, signed initial X wind in heights/sec, multipliers .3 to 2, duration seconds of emission or continuous.
+Your choice of visual technique. Feel free to invent custom optical effects, wisps, atmosphere and soft light in shade instead of using any helper. Match any glow and illumination to the moving source. Preserve its attachment through occlusions. Carry wind through transitions, vary density, curl and dissipation. Prioritize natural irregularity and readable contrast.
+shade MUST return RGB uint8 H,W,3. rgb writable, depth float32 and ids uint16 read-only (0 stage/background). project(x,y,z) returns pixel x,y (down),depth (nearer smaller), accepts arrays. Use vectorized numpy/cv2, cropped regions, guard empty masks. No per-pixel Python loops or new randomness each frame.
+Optional s.separate(center_xy,half_xy,obstacle_xy,obstacle_half_xy,gap=.04) returns nearest separated center (x,y) for axis-aligned floor bounds. Include rotation in supplied bounds. Use the result for every part of the moved assembly.
+Before coding, plan in real units. Check start, middle and end: separate footprints of unrelated objects with positive clearance, allow room for swept paths, keep connected parts anchored. Account for thickness of shells, layers and supports. No coincident surfaces or protruding interiors. Use distinctive real construction details and vary roughness. For organic effects avoid flat silhouettes: moving translucent layers, irregular contours and coherent local illumination. Keep the creative technique your own.
+USER BRIEF

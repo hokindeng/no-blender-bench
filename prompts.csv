@@ -1,0 +1,1001 @@
+task,category,prompt,pure_s,astra_s,blender_s
+F001,mechanics,A wooden folding ruler unfolds at two brass pivots until all three segments line up.,142.1,87.6,264.3
+F002,light material,"A ceramic nightlight with star-shaped cutouts lights up, casting stars onto the nearby wall.",140.4,108.1,285.2
+F003,matter,"Dark coffee drips from two espresso spouts into a small white cup, forming a tan foam layer.",111.7,174.0,285.6
+F004,flexible,A thick striped towel slips down one side of a bathroom rail and falls to the floor.,,102.9,302.7
+F005,agents life,"A robot suction head descends onto a cardboard box, transfers it to a belt and releases it.",100.1,88.3,260.1
+F006,mechanics,The top lever of a steel stapler presses a stack of paper flat and springs back.,120.0,92.3,246.1
+F007,light material,"A glossy scalloped vase turns slowly in a window, revealing uneven turquoise glaze.",167.4,97.6,293.1
+F008,matter,Bubbles stream from a slice of lime in a tall glass of soda and pop at the surface.,111.7,86.8,443.4
+F009,flexible,"The zipper of a denim pouch travels from left to right, closing the gap behind it.",223.4,99.5,283.8
+F010,agents life,"A round robot vacuum approaches a chair leg, backs up and turns around it.",114.7,86.3,256.9
+F011,mechanics,"A screwdriver turns a slotted screw down into a piece of pine, then lifts clear.",115.5,87.9,245.9
+F012,light material,A tilted pocket mirror catches the sun and sends a bright patch across a brick wall.,138.2,108.4,418.2
+F013,matter,"A soap dispenser pump goes down, releasing a ribbon of gel onto a sponge.",96.2,,450.5
+F014,flexible,A retractable badge reel pulls its dangling ID card back up until the cord is short.,140.5,86.4,213.9
+F015,agents life,Two robotic arms pass a short metal rod from one gripper to the other without dropping it.,,86.0,297.9
+F016,mechanics,The numbered knob on a retro radio turns clockwise as its tuning needle slides to the right.,,87.5,286.8
+F017,light material,Dew beads on a dark leaf sparkle in succession as the camera moves past them.,178.3,92.3,311.7
+F018,matter,An hourglass stands still while sand falls through the waist and builds a cone below.,102.4,98.8,342.3
+F019,flexible,A loose braided headphone cable swings beneath a hanging pair of headphones and settles.,113.0,95.9,245.0
+F020,agents life,"A quadcopter lifts off a marked pad, hovers and tilts to fly sideways.",,77.8,
+F021,mechanics,A spinning bicycle wheel slows to rest as two brake pads squeeze the rim.,426.1,98.9,239.1
+F022,light material,A neon outline of a crescent moon flickers twice before glowing steadily above wet pavement.,115.5,80.8,303.2
+F023,matter,"A small snowball rolls downhill, gathering a larger coat of snow and leaving a track.",132.8,89.1,470.5
+F024,flexible,"A tennis ball strikes the center of a racket, bending the strings before bouncing back.",103.7,88.7,231.6
+F025,agents life,A wrist-mounted robot tool turns a key in a lock and withdraws it.,112.1,124.4,269.7
+F026,mechanics,A canal drawbridge rises on a hinge while a small barge passes underneath.,129.8,98.6,320.7
+F027,light material,"A pair of round reading glasses slides over a printed map, enlarging the lines under each lens.",133.0,95.2,232.0
+F028,matter,"A single soap bubble grows on a wire hoop, detaches and bursts in midair.",118.4,81.0,237.6
+F029,flexible,A diamond kite banks in a steady breeze as bows along its tail follow the turn.,126.5,85.9,164.1
+F030,agents life,A small factory robot seats a square peg into the matching hole of a wooden block.,146.9,79.3,225.9
+F031,mechanics,A bolt slides clear of its keeper and the wooden door swings inward.,372.9,86.2,266.9
+F032,light material,Venetian blinds tilt shut until the bright stripes on a wooden floor vanish.,125.7,93.4,320.9
+F033,matter,A campfire between charred logs flares briefly and sends embers up into the night.,214.2,84.1,260.0
+F034,flexible,A small rubber suction cup flattens against a glass pane and stays attached after release.,115.1,89.9,335.4
+F035,agents life,"A miniature excavator scoops gravel, swings sideways and empties its bucket.",181.8,91.5,256.2
+F036,mechanics,"A mechanical pencil clicks twice, extending its graphite tip a little each time.",134.1,93.5,223.8
+F037,light material,A string of colored bulbs draped along a balcony switches on from left to right.,107.9,86.8,303.1
+F038,matter,"A match is struck along a matchbox, flares and settles to a small upright flame.",227.0,,251.6
+F039,flexible,A folded paper boat rocks from side to side as a small wave passes beneath it.,129.4,103.3,257.4
+F040,agents life,A warehouse cart follows a curved floor stripe and stops squarely at a charging dock.,142.7,89.5,304.9
+F041,mechanics,A ring pull pivots up and pushes in the scored tab of an unopened aluminum can.,170.9,94.3,227.0
+F042,light material,"A street signal changes from green to amber to red, reflected in wet asphalt.",132.6,85.6,314.4
+F043,matter,A miniature steam engine pulls away from a platform with rhythmic white puffs from the chimney.,149.0,102.6,291.2
+F044,flexible,"A ball of orange yarn unwinds across the floor, leaving a loose curved strand behind.",106.0,81.6,268.6
+F045,agents life,An adult wrist rotates to show a watch face and the second hand advances.,349.9,94.4,295.4
+F046,mechanics,A decorated folding fan spreads into a semicircle around its single pivot.,181.0,98.7,243.3
+F047,light material,"A crinkled foil wrapper turns under a softbox, scattering highlights across its folds.",163.8,93.6,253.8
+F048,matter,A fountain pen draws a looping dark line across textured paper and lifts away.,101.7,89.1,261.5
+F049,flexible,"A belt runs around two pulleys of different sizes, carrying a white mark around the loop.",95.9,74.9,253.0
+F050,agents life,An adult index finger presses a white piano key and releases it while adjacent keys stay still.,146.1,95.4,270.1
+F051,mechanics,Through a transparent cassette window the supply reel shrinks as tape winds onto the other reel.,129.7,,290.5
+F052,light material,A slow orbit around a black lacquer box reveals gold inlay continuing around the corner.,168.4,90.4,268.5
+F053,matter,A small sieve shakes powdered sugar onto a stack of pancakes.,119.9,87.6,239.1
+F054,flexible,A satin bow tightens around a bouquet as both loose ends are pulled apart.,,89.5,253.6
+F055,agents life,Close on an adult face as the eyelids blink once and the gaze turns toward a window.,,87.1,274.6
+F056,mechanics,Three numbered wheels on a padlock align and its shackle pops open.,,90.6,246.6
+F057,light material,"A red pencil slides behind a ribbed glass block, breaking into distorted stripes.",96.8,95.2,256.4
+F058,matter,"A red maple leaf spirals down and settles on a still pond, sending out ripples.",127.5,88.3,251.8
+F059,flexible,"A wooden clothespin opens, slips over a clothesline and snaps shut.",142.2,87.6,258.5
+F060,agents life,A clay portrait of an adult shifts from a neutral expression to a broad smile.,185.1,96.9,232.5
+F061,mechanics,"A scissor lift extends, keeping a toolbox level as it rises.",114.5,86.1,265.5
+F062,light material,A moving spotlight sweeps over a velvet tray of three differently cut gemstones.,146.8,91.8,257.4
+F063,matter,Snow gathers gradually on the top rail of a dark wooden fence.,128.7,82.1,281.2
+F064,flexible,An accordion paper lantern expands vertically from a flat disk and lights up.,111.6,89.3,276.4
+F065,agents life,An articulated wooden figure bends its knees and shoots a basketball through a hoop.,145.0,92.5,272.7
+F066,mechanics,The side window of a parked car rolls down and disappears inside the door.,105.8,87.0,249.6
+F067,light material,"The corner of a commemorative stamp lifts, exposing adhesive beneath a shimmering foil border.",125.1,92.5,233.4
+F068,matter,"A chrome tap shuts off, its stream thinning to two final drops in a steel sink.",,92.5,261.2
+F069,flexible,A folded memory foam pillow slowly unfolds and regains its shape on a bed.,137.3,97.9,282.2
+F070,agents life,A five-armed starfish crawls slowly over a ridge of pale sand.,148.4,89.4,260.8
+F071,mechanics,"A horseshoe magnet approaches a paper clip, picks it up and carries it away.",119.1,81.8,245.7
+F072,light material,"A raking light moves over a white porcelain dish, revealing fine crackle in its glaze.",105.0,79.1,422.2
+F073,matter,A squeeze bottle draws a zigzag of mustard on a hot dog and pulls away cleanly.,124.5,87.9,254.1
+F074,flexible,A flexible car antenna bends under a gust and vibrates back to rest.,,88.6,293.8
+F075,agents life,A praying mantis perched on a twig turns its triangular head and folds its front legs.,104.4,82.9,252.7
+F076,mechanics,A motor spins up a grinding wheel and sparks fly only while a chisel touches the edge.,109.8,82.8,221.3
+F077,light material,"A digital bedside clock flips from 11:59 to 12:00, casting green light on the nightstand.",107.1,82.9,282.9
+F078,matter,A cork pops out of a champagne bottle followed by a short spray of foam.,93.4,79.4,224.3
+F079,flexible,A diving board bends down under a heavy medicine ball and springs up as the ball rolls off.,118.7,94.4,241.9
+F080,agents life,Paired leaflets of a sensitive plant fold inward one pair at a time along the stem.,100.9,89.7,263.0
+F081,mechanics,A garden parasol opens as a sliding collar pushes up the ribs under its fabric.,137.3,95.3,265.0
+F082,light material,"A parked motorcycle switches on its headlight, lighting a cone of mist in a dark alley.",127.4,,550.2
+F083,matter,Two glowing blobs merge inside a lava lamp and drift upward together.,114.3,78.6,314.3
+F084,flexible,A gymnast's ribbon traces two broad loops behind a moving wand.,150.0,105.5,
+F085,agents life,A woodpecker clings to bark and pecks three times at the same spot.,116.3,89.4,228.8
+F086,mechanics,A padded office chair swivels half a turn while its five wheeled feet stay still.,138.0,,249.4
+F087,light material,A holographic sticker on a record sleeve shifts from violet to green as the sleeve tilts.,,91.0,243.5
+F088,matter,A small humidifier emits a column of cool mist that curls around a shelf above it.,156.0,82.7,299.2
+F089,flexible,A snow-covered pine branch springs upward when a clump slides off its tip.,107.0,88.7,319.5
+F090,agents life,A sea turtle sweeps its front flippers and glides over a coral reef.,144.0,103.6,274.7
+F091,mechanics,A red handwheel rotates on a pipe valve and its threaded stem rises.,101.7,87.0,277.0
+F092,light material,A thin porcelain teacup slides in front of a candle and glows through its translucent wall.,176.3,78.4,279.8
+F093,matter,Oat flakes tumble from a tipped carton into a blue breakfast bowl and settle.,116.1,85.9,270.4
+F094,flexible,"A red playground ball lands on a trampoline, stretches the mat and rebounds.",131.2,79.9,272.7
+F095,agents life,"A tightly closed tulip opens in time lapse, exposing the stamens inside.",128.5,92.4,297.0
+F096,mechanics,A turntable tonearm lowers its stylus into the outer groove of a spinning record.,,93.9,235.0
+F097,light material,Sunlit ripples drift across the blue tiles and ladder of an empty swimming lane.,175.1,80.8,538.8
+F098,matter,A rocket climbs above rooftops and bursts into a ring of fading golden trails.,93.7,78.7,508.8
+F099,flexible,The triangular flap of a paper envelope folds down over a letter.,110.6,85.7,241.6
+F100,agents life,A betta fish spreads its fins and turns around a stalk of aquatic grass.,143.0,94.8,202.3
+F101,mechanics,A chrome hole punch presses through a blue card and leaves two clean circular holes.,122.4,85.5,256.5
+F102,light material,A triangular prism slowly turns in white light and sweeps a rainbow across a matte wall.,210.4,112.1,356.5
+F103,matter,Rice pours through a metal funnel into a transparent measuring jug and forms a small cone.,148.1,96.7,305.8
+F104,flexible,A guitar pick pulls one steel string sideways and releases it into a fading vibration.,131.6,107.8,306.1
+F105,agents life,A robot with parallel jaws sorts a metal washer from a pile into a recessed tray.,92.5,84.0,248.6
+F106,mechanics,A slatted shop shutter rises smoothly from the pavement and winds around its exposed overhead drum.,128.0,97.1,318.5
+F107,light material,A tungsten filament warms from dark red to brilliant amber inside a clear glass bulb.,97.0,92.0,367.0
+F108,matter,A single drop of blue ink sinks through clear water and opens into branching wisps.,138.7,82.6,207.6
+F109,flexible,"A striped windsock hangs limp and gradually fills, pointing across the runway.",118.3,80.1,196.2
+F110,agents life,A robotic hand wraps around a lever and pulls it toward the edge of a workbench.,124.7,,272.8
+F111,mechanics,A four-slot Geneva wheel advances twice as a brass pin sweeps through its slots.,165.0,108.0,258.5
+F112,light material,A reflected window grid bends around a polished mixing bowl as it tips onto its rim.,151.9,89.7,365.2
+F113,matter,Three ice cubes tumble from a scoop into a short glass and settle against each other.,151.3,108.8,291.7
+F114,flexible,A heavy flag ripples from the pole to its free edge while staying attached at two corners.,,84.1,205.7
+F115,agents life,A tracked inspection rover creeps over a raised cable and levels out on the other side.,106.6,94.8,254.9
+F116,mechanics,A camera lens extends from a compact body before its iris closes to a small polygon.,149.8,92.3,262.1
+F117,light material,Two overlapping polarizing sheets darken and brighten where they cross as one rotates.,97.6,94.1,270.7
+F118,matter,A powder tablet drops into water and releases a rising curtain of tiny bubbles.,83.3,90.4,453.4
+F119,flexible,The upper corner of a book page curls upward and the page turns across the spine.,103.6,110.3,243.3
+F120,agents life,"A small quadruped robot steps onto a low curb, lifting its front feet before its hind feet.",189.4,98.6,270.5
+F121,mechanics,"An exposed piano hammer rises to strike a string, then drops back against its felt stop.",198.3,92.9,247.8
+F122,light material,"A highlight travels across a curving motorcycle fuel tank, revealing fine metallic flakes.",142.2,86.4,206.6
+F123,matter,Honey stretches from a raised wooden dipper and coils on a white saucer.,107.6,,276.8
+F124,flexible,A rubber loop stretches between two steel pins and snaps back as one retracts.,140.6,97.8,264.9
+F125,agents life,An autonomous delivery cart stops at a doorway and opens its top compartment.,195.9,107.9,258.9
+F126,mechanics,A chain hoist draws a cast iron hook upward until it stops just short of a yellow block.,105.7,81.3,
+F127,light material,A light comes on behind a thin porcelain shell and exposes an embossed leaf pattern.,89.9,84.8,511.0
+F128,matter,"Two raindrops strike a still pond at different points, sending overlapping rings outward.",,,246.2
+F129,flexible,"A checked cloth slides over a table edge, pulling its folds toward the floor.",,86.2,259.0
+F130,agents life,"A welding robot follows a curved metal seam, leaving a glowing bead that cools behind it.",148.4,90.5,241.0
+F131,mechanics,"A submarine hatch spins its locking wheel, retracts its bolts and tilts outward.",493.1,109.0,289.2
+F132,light material,"A luminous watch dial remains visible as a desk light fades, with the second hand still ticking.",156.3,100.5,319.7
+F133,matter,A pebble skips twice across a lake before disappearing with a small splash.,167.7,82.8,251.8
+F134,flexible,A corrugated drinking straw bends at its accordion neck while its lower shaft stays straight.,141.7,90.9,186.4
+F135,agents life,An adult hand turns a ridged volume knob clockwise and releases it at a marked position.,240.9,102.1,249.2
+F136,mechanics,A typewriter key swings up to the ribbon and prints a single letter on paper.,116.1,108.2,245.1
+F137,light material,A rotating perforated cylinder casts moving rows of small light spots onto a curved screen.,97.6,96.2,304.3
+F138,matter,A narrow stream of white paint folds over itself into a puddle on a black tile.,129.8,93.2,248.6
+F139,flexible,A hanging wind chime rocks gently as its central clapper touches successive metal tubes.,107.2,79.4,249.0
+F140,agents life,An adult gardener in gloves gently presses soil around a young seedling.,194.4,107.3,234.9
+F141,mechanics,A parking barrier rises from horizontal as the striped counterweight moves down.,122.4,77.3,245.6
+F142,light material,A ring of condensation forms beneath a chilled tumbler as a hand lifts the glass away.,321.4,,285.2
+F143,matter,A soft lump of dough flattens beneath a rolling pin and springs back slightly.,113.7,83.0,267.5
+F144,flexible,Two sheer curtains part along an overhead rail and gather into folds at the sides.,123.6,,355.3
+F145,agents life,"An adult lifts a teacup by the handle, takes a sip and lowers it to the saucer.",,109.4,
+F146,mechanics,A swivel caster under a loaded cart turns around its stem before the wheel starts rolling.,217.1,95.5,263.8
+F147,light material,A figure approaches the far side of a frosted glass door and its silhouette sharpens.,126.3,91.3,342.2
+F148,matter,Ground coffee showers from a grinder into a metal filter basket until it is nearly level.,183.6,127.2,297.5
+F149,flexible,A fitted sheet is pulled over the last corner of a mattress and settles tight.,143.6,94.6,311.7
+F150,agents life,An adult face raises one eyebrow and tilts slightly in a questioning expression.,136.8,102.2,233.2
+F151,mechanics,A filing drawer travels fully outward on nested metal slides and stops at the end of the rails.,123.8,93.6,241.7
+F152,light material,A dark heat-sensitive mug gradually exposes a mountain landscape as hot water fills it.,95.7,92.2,240.6
+F153,matter,"A knife presses through an iced sponge cake, releasing a few crumbs onto the plate.",108.3,86.1,247.8
+F154,flexible,The loose end of a knitted scarf lifts in a breeze while the knot stays against a coat.,156.3,94.3,251.0
+F155,agents life,"A spotted ladybird climbs to the tip of a leaf, opens its wing covers and takes flight.",102.7,87.8,235.4
+F156,mechanics,A small mechanical gripper closes its three jaws evenly around a hexagonal socket.,98.3,91.0,268.9
+F157,light material,An iridescent patch of oil expands on a puddle as small ripples cross its surface.,130.0,77.6,234.6
+F158,matter,A bicycle tire rolls through a muddy patch and flings droplets backward.,178.1,87.8,223.8
+F159,flexible,An accordion bellows opens and compresses between two rigid end panels.,116.4,82.5,247.6
+F160,agents life,A hummingbird hovers in front of a trumpet flower and briefly dips its bill inside.,157.1,91.6,254.1
+F161,mechanics,The glass door of a compact oven folds down and a baking rack slides halfway out.,116.6,92.1,286.7
+F162,light material,"A carved shell pendant swings gently, shifting from pink to green in the light.",171.2,84.1,282.5
+F163,matter,"A fingertip traces a loop on a steamed window, clearing a line through the condensation.",100.5,84.9,492.1
+F164,flexible,"A steel tape extends from its case, bends under its own weight and retracts.",147.6,88.9,224.7
+F165,agents life,A squirrel rotates an acorn between its forepaws and brings it toward its mouth.,98.5,97.7,328.9
+F166,mechanics,A row of escalator steps emerges from a flat landing and forms a moving staircase.,137.0,111.6,321.8
+F167,light material,"A microscope objective lowers toward a slide, and its polished barrel reflects the red stage clip.",168.4,94.3,306.6
+F168,matter,A handful of kernels pop in succession inside a glass pot.,92.6,,342.5
+F169,flexible,A wave travels down a braided rope stretched between a moving handle and a fixed post.,144.4,82.5,230.6
+F170,agents life,A translucent jellyfish contracts its bell twice and drifts upward with trailing tentacles.,168.1,86.6,252.5
+F171,mechanics,"A crank rotates an apple against a peeler, leaving a narrow spiral of exposed flesh.",105.9,95.7,260.2
+F172,light material,A row of hexagonal wall lights switches on in a wave that reflects across a stone floor.,266.4,85.7,311.5
+F173,matter,A narrow ridge of powder snow collapses and sweeps down a rocky incline.,118.9,80.2,252.1
+F174,flexible,A sheet of clear wrapping film stretches taut over the rim of a ceramic bowl.,202.6,89.5,322.8
+F175,agents life,A garden snail extends its feelers and slides over the rounded edge of a wet stone.,115.4,95.5,297.9
+F176,mechanics,Two canal lock gates swing apart as a narrow boat waits behind them.,,104.0,292.4
+F177,light material,A ribbed aluminum cap rolls across a black counter while a narrow white highlight runs around it.,150.4,77.2,259.6
+F178,matter,A rectangular sponge compresses between two plates and releases water from its sides.,174.2,85.1,244.2
+F179,flexible,A garden hose uncoils across paving stones as its nozzle is pulled forward.,173.4,85.0,227.3
+F180,agents life,A long-legged crane lowers its beak into shallow water and lifts it with a small fish.,136.9,83.7,204.1
+F181,mechanics,A pair of exposed alarm clock bells vibrates as a tiny hammer alternates between them.,200.9,93.9,231.9
+F182,light material,A velvet cushion develops a broad change in sheen as a brush passes across the nap.,139.3,89.7,576.4
+F183,matter,An air bubble travels up a liquid-filled spiral tube and exits at the open top.,115.6,99.1,344.8
+F184,flexible,"A rubber tire flattens against the ground under an increasing load, then regains its shape.",,95.7,374.9
+F185,agents life,A cat reaches one paw through a gap to bat a rolling cork back under a cabinet.,154.6,104.2,289.9
+F186,mechanics,A small outboard motor tilts down into water and its propeller begins spinning.,233.2,97.8,273.9
+F187,light material,A bundle of optical fibers fans outward while its glowing tips change color in sequence.,149.1,91.3,277.9
+F188,matter,A gust carries grains over the crest of a sand dune and deposits them on the far slope.,119.0,79.1,238.3
+F189,flexible,A sheet of paper folds down its center and unfolds with a visible crease.,103.4,92.8,265.9
+F190,agents life,A koi fish turns beneath a lily pad and reappears on the opposite side.,112.1,85.9,294.9
+F191,mechanics,A wooden shuttle crosses a loom and the comb presses the new thread into the cloth.,101.9,104.6,277.5
+F192,light material,A solar eclipse advances until only a thin luminous ring remains around the dark disk.,88.6,83.3,191.4
+F193,matter,"A drop grows on the tip of an icicle, detaches and breaks on the stone below.",110.3,75.4,244.4
+F194,flexible,Two hair ties stretch around a growing bundle of pencils without slipping off.,145.0,93.5,235.8
+F195,agents life,A fly lands between the lobes of a Venus flytrap and the toothed leaves close around it.,117.5,99.1,248.3
+F196,mechanics,"A wax seal stamp lifts vertically from a round pool of red wax, revealing a raised emblem.",146.1,90.2,257.2
+F197,light material,"A stripe of varnish is applied to unfinished oak, leaving a darker glossy trail behind the brush.",116.3,92.3,230.7
+F198,matter,A sliding gate opens at the base of a glass hopper and dry beans pour into a tray.,176.9,103.1,310.5
+F199,flexible,A hooked fishing rod bends toward the water as its line tightens and relaxes.,129.0,82.1,240.7
+F200,agents life,Several seeds detach from a dandelion head and drift away on a breeze.,112.4,89.8,309.5
+F201,mechanics,A handwheel drives a toothed rack straight out of its housing.,119.1,95.6,250.4
+F202,light material,Light through a hanging water drop inverts a flower behind it.,123.8,100.2,286.7
+F203,matter,A small stream fills and tips a wooden water scoop.,117.7,119.5,247.5
+F204,flexible,A beach ball slowly deflates around an open valve.,114.2,81.8,244.8
+F205,agents life,A warehouse robot pushes a wooden crate onto a floor scale.,118.9,95.3,292.8
+F206,mechanics,Six overlapping blades open a round aperture around a stationary lens.,125.1,136.3,263.7
+F207,light material,A hairline crack becomes visible as a light sweeps over porcelain.,100.2,82.4,297.3
+F208,matter,Three staggered jets rise from a tiled fountain and collapse.,131.3,75.6,283.6
+F209,flexible,A compression spring buckles sideways under excessive load.,138.9,87.4,291.9
+F210,agents life,A padded gripper places a small medicine bottle upright in a rack.,221.4,83.1,225.8
+F211,mechanics,A wing nut runs down a threaded rod and clamps two plates.,119.6,89.0,251.7
+F212,light material,A butterfly wing changes from blue to bronze as it turns.,179.8,97.3,231.7
+F213,matter,A blacksmith hammer lands on glowing iron and scatters orange sparks.,124.7,82.0,275.8
+F214,flexible,Raindrops stretch the fabric of a suspended raincoat hood.,112.5,88.4,238.8
+F215,agents life,A robotic nozzle traces a continuous bead around a rectangular panel.,122.9,84.6,255.8
+F216,mechanics,A hanging brass weight pulls a spring scale needle down to a stable reading.,,101.6,236.7
+F217,light material,Two polished quartz crystals rotate and exchange reflected highlights.,211.9,100.1,307.8
+F218,matter,Ash flakes detach from a burnt twig and float upward.,95.8,,196.5
+F219,flexible,A white bandage unrolls around a cylindrical support.,102.8,96.0,287.5
+F220,agents life,A harvesting arm twists a ripe orange free from its stem.,207.1,85.2,234.6
+F221,mechanics,An embossing press lifts to expose a raised star on card stock.,91.4,92.7,289.5
+F222,light material,A beam reveals green patina in the recesses of a bronze coin.,125.1,92.9,284.0
+F223,matter,A thick soup bubbles around floating herbs in a saucepan.,129.5,86.2,285.7
+F224,flexible,Long willow branches sweep across the surface of a pond.,115.4,90.2,
+F225,agents life,A forklift slides its forks beneath a loaded pallet and lifts.,,101.8,261.4
+F226,mechanics,An exposed balance wheel oscillates beneath a watch bridge.,151.2,,313.9
+F227,light material,A strand of pearls catches moving reflections from a passing window.,107.7,85.1,305.1
+F228,matter,A shallow pool of water boils away on a hot plate.,114.8,99.6,317.8
+F229,flexible,The bottom of a hanging rope ladder swings away from a wall.,133.6,98.4,265.8
+F230,agents life,A conveyor diverter swings out to guide one parcel sideways.,147.2,109.3,286.4
+F231,mechanics,A bicycle crank drives a chain around a much smaller rear sprocket.,243.7,87.3,241.3
+F232,light material,A straight pencil lowered into water appears offset at the surface.,134.1,88.2,296.0
+F233,matter,Red wax drips from a candle and pools around its base.,93.6,86.4,252.6
+F234,flexible,A fabric grocery bag bulges as oranges drop inside.,,99.5,278.6
+F235,agents life,An adult painter rotates a brush between two fingertips.,167.8,95.9,270.3
+F236,mechanics,A suitcase latch snaps down over its keeper.,138.8,95.3,243.5
+F237,light material,Shadows from a leaded glass window travel over a stair tread.,115.8,97.7,274.9
+F238,matter,Salt spills from a tilted shaker into a small mound.,116.7,86.7,258.8
+F239,flexible,A handwritten scroll slowly unrolls between two wooden rollers.,130.1,96.9,245.7
+F240,agents life,An adult reaches for a door handle and depresses it.,256.8,102.1,606.1
+F241,mechanics,A treadle moves a sewing machine needle through striped cloth.,100.6,107.4,
+F242,light material,A flashlight illuminates a reflective road sign in the dark.,129.2,92.5,244.0
+F243,matter,A rotating paddle throws dry sand against a clear shield.,110.1,87.5,250.1
+F244,flexible,A corrugated duct straightens as its free end is pulled.,213.2,83.8,235.4
+F245,agents life,An adult turns their head and a long braid swings behind them.,175.5,85.3,238.9
+F246,mechanics,A bench vise closes its jaws around a rectangular block of oak.,125.8,80.4,195.9
+F247,light material,Blue runway lights pulse in order along wet tarmac.,94.7,74.5,272.2
+F248,matter,A puff of white steam escapes a pressure cooker valve.,178.3,81.2,690.1
+F249,flexible,An origami crane flaps its folded wings when the tail moves.,143.5,102.0,230.4
+F250,agents life,An adult squints briefly as sunlight crosses their face.,118.1,104.2,
+F251,mechanics,A dial caliper slides shut around a steel bearing.,101.6,91.5,262.0
+F252,light material,A focused sunspot moves across the grain of a wooden desk.,86.7,78.2,221.7
+F253,matter,A mound of shaved ice collapses as syrup runs down its side.,108.9,87.4,343.4
+F254,flexible,A row of reeds bends in a traveling gust.,137.5,87.6,249.3
+F255,agents life,A crow hops onto a railing and folds its wings.,98.3,94.7,240.5
+F256,mechanics,A motorized fader travels up a mixing desk and stops midway.,124.6,96.2,275.9
+F257,light material,A brushed steel panel turns beneath a long fluorescent lamp.,134.5,81.4,248.4
+F258,matter,A dense cluster of soap bubbles slowly merges and pops.,183.5,87.9,261.1
+F259,flexible,Soft paintbrush bristles fan outward under pressure against paper.,183.9,102.4,
+F260,agents life,A kangaroo lands on both hind feet and steadies itself.,153.7,91.2,234.9
+F261,mechanics,A pair of saloon doors swings apart and returns to center.,,93.4,290.1
+F262,light material,The shadow of a fence stretches across glittering snow.,254.1,,263.8
+F263,matter,A thumb presses a deep indentation into wet clay.,136.5,,264.7
+F264,flexible,A weighted fishing net opens into a broad circle in the air.,108.3,90.2,262.5
+F265,agents life,A shore crab scuttles sideways around a shell.,121.5,89.4,266.5
+F266,mechanics,A yellow gantry trolley crosses its rail carrying a hanging pallet.,124.9,90.5,321.7
+F267,light material,A matte clay sphere rolls through bands of warm and cool light.,98.7,76.1,314.1
+F268,matter,Colored marbles funnel into a narrow wooden chute one at a time.,116.6,101.4,235.2
+F269,flexible,A flexible steel strip springs upright after bending against a stop.,106.6,83.8,262.0
+F270,agents life,A duck dips its head underwater and resurfaces.,227.9,110.7,280.8
+F271,mechanics,A segmented garage door follows curved tracks into the ceiling.,150.5,111.2,388.7
+F272,light material,A scanner bar travels beneath a sheet of translucent tracing paper.,134.1,111.7,296.8
+F273,matter,A burst of glitter settles over a black lacquered box.,120.1,88.1,267.6
+F274,flexible,A paper tissue flutters down onto a tiled floor.,101.9,110.6,246.9
+F275,agents life,A fox turns both ears toward a rustling bush.,121.3,85.7,348.9
+F276,mechanics,A film projector advances perforated film through a gate.,141.7,99.4,
+F277,light material,A UV lamp reveals fluorescent ink on an otherwise blank ticket.,99.1,92.6,272.7
+F278,matter,A shredder feeds a sheet into falling strips of paper.,130.1,93.5,239.1
+F279,flexible,Wet cotton mop strands trail behind a turning handle.,187.8,94.5,257.3
+F280,agents life,An owl rotates its head while keeping its body still.,133.5,92.2,251.8
+F281,mechanics,A railroad switch changes the path of a model train.,122.5,108.3,295.1
+F282,light material,A silver chain slides slowly over a black velvet display.,126.5,129.4,309.2
+F283,matter,A red rubber ball falls into a shallow pool and rebounds.,121.4,129.0,366.4
+F284,flexible,A string of triangular pennants flutters between fixed supports.,100.4,101.2,241.9
+F285,agents life,A seahorse curls its tail around a blade of sea grass.,181.9,98.5,231.9
+F286,mechanics,A turnstile advances exactly one arm and locks.,140.6,98.7,259.9
+F287,light material,A sunset reflection moves across mirrored sunglasses as they tilt.,118.8,95.7,213.3
+F288,matter,A submerged air stone sends up a spreading column of bubbles.,93.9,79.6,267.2
+F289,flexible,A clear bag slowly inflates around a stream of air.,157.3,94.5,326.0
+F290,agents life,A parrot steps from a perch onto a wooden ring.,150.9,93.6,249.3
+F291,mechanics,A transparent cutaway shows a piston driving a crank through a full cycle.,121.5,,293.9
+F292,light material,Candlelight flickers across the hammered surface of a copper pot.,101.0,94.1,255.8
+F293,matter,Steam spirals above a narrow-necked ceramic flask.,116.8,84.8,269.0
+F294,flexible,A wide straw hat brim bends upward in a gust.,160.8,,303.3
+F295,agents life,A cactus flower opens under the shifting morning light.,153.2,97.6,361.2
+F296,mechanics,A four-bar linkage rocks a short output arm as the crank turns.,117.9,99.5,251.3
+F297,light material,A phosphorescent dial fades after a bright lamp switches off.,86.8,98.9,249.5
+F298,matter,Strawberry jam slides off a spoon onto a slice of toast.,104.2,96.7,251.5
+F299,flexible,A drawstring pulls the rim of a canvas pouch closed.,136.2,98.1,271.4
+F300,agents life,A young sunflower turns its head slowly toward the sun.,171.5,84.3,250.2
+F301,mechanics,Show a bicycle kickstand folding up under spring tension.,187.7,113.6,263.0
+F302,light material,Show a polished spoon reflecting a passing red ball.,96.7,93.7,250.2
+F303,matter,Show a scoop pouring dry lentils into a paper sack.,122.9,93.9,244.4
+F304,flexible,Show a loose hammock sagging under a cushion.,235.7,84.8,235.1
+F305,agents life,Show a crablike robot stepping over a low barrier.,150.5,89.7,260.2
+F306,mechanics,Show a rotary phone dial returning after a single pull.,,117.5,287.6
+F307,light material,Show a gold leaf surface wrinkling under a sliding stylus.,122.9,98.1,246.2
+F308,matter,Show loose flour puffing outward as a fist lands nearby.,143.9,95.2,268.6
+F309,flexible,Show a bamboo pole springing back after release.,99.1,97.2,271.9
+F310,agents life,Show a cobot aligning a circuit board with standoffs.,130.5,79.9,279.1
+F311,mechanics,Show a safe wheel retracting three heavy locking pins.,183.2,96.5,258.0
+F312,light material,Show a wet marble tile reflecting a swinging pendant lamp.,104.9,90.3,326.9
+F313,matter,Show fizzy soda overflowing the lip of a can.,,88.3,252.4
+F314,flexible,Show a ruffled skirt flaring as a mannequin spins.,,83.6,252.3
+F315,agents life,Show a wheeled robot backing into a charging dock.,126.9,83.3,226.2
+F316,mechanics,Show a key entering a lock and turning the cylinder.,106.6,93.2,275.2
+F317,light material,Show a flashlight passing behind a grid of green bottles.,164.4,90.0,428.5
+F318,matter,Show warm caramel pooling around a pear.,141.8,,302.8
+F319,flexible,Show fingers bunching a silk handkerchief.,188.0,99.9,255.4
+F320,agents life,Show a robot wrench tightening the top of a jar.,211.7,105.0,305.6
+F321,mechanics,Show a corkscrew lifting a cork clear of a bottle.,147.7,86.1,233.4
+F322,light material,Show the shadow of a spinning mobile moving across wallpaper.,92.0,106.4,230.8
+F323,matter,Show a rubber boot splashing into a shallow puddle.,,87.4,256.4
+F324,flexible,Show a cotton rope winding around a dock cleat.,159.3,108.1,257.2
+F325,agents life,Show a parallel gripper stacking two wooden blocks.,132.9,89.8,253.9
+F326,mechanics,Show a train coupling snapping around its mating hook.,261.2,99.9,255.7
+F327,light material,Show a lighthouse beam sweeping over dark coastal rocks.,123.4,,278.2
+F328,matter,Show dust rising behind a rolling toy truck.,241.3,85.3,262.8
+F329,flexible,Show a rolled carpet unfurling on a hardwood floor.,161.7,90.9,243.9
+F330,agents life,Show a camera drone hovering beside a sloping roof.,109.1,95.9,237.4
+F331,mechanics,Show a mechanical counter rolling from 099 to 100.,122.4,99.1,246.6
+F332,light material,Show a luminous cursor moving across an amber CRT screen.,117.0,86.7,277.3
+F333,matter,Show steam escaping through holes in a bamboo steamer.,,82.4,297.5
+F334,flexible,Show a foam earplug expanding after a pinch.,153.2,85.6,262.6
+F335,agents life,Show an adult tying a knot around a parcel.,191.3,138.9,290.2
+F336,mechanics,Show a compass drawing a circle on drafting paper.,125.1,100.7,261.2
+F337,light material,Show an opal ring turning above a gray surface.,217.3,98.4,258.5
+F338,matter,Show a fine mist settling on the inside of goggles.,113.5,91.8,238.3
+F339,flexible,Show a thin wire bending around a jaw of pliers.,110.8,100.8,258.3
+F340,agents life,Show an adult blowing out a birthday candle.,126.5,104.4,225.6
+F341,mechanics,Show a retractable pen tip clicking in and out.,118.6,89.7,253.7
+F342,light material,Show a mirror ball casting bright flecks on velvet.,187.3,107.5,377.1
+F343,matter,Show a splash of milk rising around a falling strawberry.,146.8,84.3,351.9
+F344,flexible,Show a knotted ribbon tightening around a parcel.,200.6,92.4,249.6
+F345,agents life,Show an adult lifting one corner of a picture frame.,,,249.7
+F346,mechanics,Show a film reel transferring tape onto a take-up spool.,134.0,102.5,238.3
+F347,light material,Show a frosted pane clearing where warm breath evaporates.,132.2,70.6,363.8
+F348,matter,Show a sugar cube slowly crumbling into hot tea.,138.8,89.6,335.8
+F349,flexible,Show a sail filling as a boat turns into wind.,187.7,92.6,237.7
+F350,agents life,Show an adult mouth forming a slow surprised expression.,164.3,86.8,263.6
+F351,mechanics,Show a suitcase extending its telescopic handle in stages.,92.0,80.3,230.1
+F352,light material,Show an aquarium lamp changing the color of aquarium gravel.,120.3,,348.2
+F353,matter,Show a thin sheet of ice breaking beneath a stone.,104.9,89.4,296.2
+F354,flexible,Show an elastic diving fin flexing underwater.,213.5,,271.5
+F355,agents life,Show a kingfisher descending toward a pond.,133.0,93.2,298.2
+F356,mechanics,Show a milling cutter carving a groove in aluminum.,114.1,89.5,250.5
+F357,light material,Show a translucent green ruler sliding over graph paper.,96.7,89.2,242.6
+F358,matter,Show swirling cocoa forming a spiral in cream.,151.9,83.8,273.7
+F359,flexible,Show a leather belt sliding through a square buckle.,114.0,107.8,249.8
+F360,agents life,Show a frog jumping from one stone to another.,157.4,88.5,242.7
+F361,mechanics,Show a row of old split-flap letters spelling PARIS.,126.1,91.5,271.8
+F362,light material,Show a neon open sign lighting one letter at a time.,90.2,91.9,282.8
+F363,matter,Show a drop of dye blooming in damp paper.,91.0,88.9,250.1
+F364,flexible,Show a shirt sleeve turning inside out.,206.7,95.8,228.4
+F365,agents life,Show a butterfly opening its wings on a blade of grass.,134.9,101.6,241.8
+F366,mechanics,Show a ferris wheel turning while its cabins remain level.,102.0,92.5,229.8
+F367,light material,Show two glass filters overlapping to produce a third color.,101.0,86.5,243.8
+F368,matter,Show a draining sink forming a whirlpool at the drain.,117.8,116.9,398.6
+F369,flexible,Show a fabric canopy drooping as rain collects.,,111.3,238.0
+F370,agents life,Show a puppy shaking water from its ears.,129.4,109.7,273.6
+F371,mechanics,Show a turntable bridge aligning with a railway track.,156.9,144.1,311.5
+F372,light material,Show a projection sliding across the pleats of a curtain.,137.7,101.1,380.6
+F373,matter,Show a garden sprinkler sweeping a fan of droplets.,146.0,94.7,327.4
+F374,flexible,Show a sheet of pasta passing between rollers.,130.2,97.8,296.9
+F375,agents life,Show a turtle pulling its head into its shell.,117.2,104.6,264.1
+F376,mechanics,Show a log splitter driving a wedge through firewood.,147.9,96.6,257.6
+F377,light material,Show a polished revolved steel finial catching a rim light.,144.6,93.0,
+F378,matter,Show a powder trail dispersing behind a skiing figure.,102.1,128.9,341.6
+F379,flexible,Show a flexible circuit curling around a dowel.,145.4,134.8,296.1
+F380,agents life,Show a beetle pushing a round seed up a slope.,171.0,91.5,
+F381,mechanics,Show a clock pendulum releasing the next escapement tooth.,194.5,108.1,249.1
+F382,light material,Show a thin gold border emerging on a spinning ceramic plate.,174.4,96.9,247.6
+F383,matter,Show a row of bubbles rising through viscous oil.,98.6,91.9,195.4
+F384,flexible,Show a flexible measuring strip wrapping around a jar.,120.4,109.4,260.9
+F385,agents life,Show a sunflower seedling pushing through soil.,115.3,91.0,266.4
+F386,mechanics,Show a row of vending coils dispensing a snack.,106.9,123.9,285.7
+F387,light material,Show a flashlight revealing the threads of a woven rug.,132.7,93.9,350.8
+F388,matter,Show a wall of foam advancing across wet sand.,143.6,93.9,330.5
+F389,flexible,Show a violin bow bending as its screw tightens.,157.0,90.5,251.5
+F390,agents life,Show a lobster testing a shell with its antennae.,127.0,90.5,269.9
+F391,mechanics,Show a bicycle derailleur shifting the chain one gear.,,114.9,280.0
+F392,light material,Show a passing shadow darkening a row of frosted bulbs.,107.0,91.8,285.2
+F393,matter,Show melted chocolate dripping through a wire rack.,111.1,98.8,268.6
+F394,flexible,Show a deflated parachute collapsing onto a field.,,96.4,253.6
+F395,agents life,Show a jellyfish turning past a rock formation.,132.2,89.6,206.5
+F396,mechanics,Show a wheel rolling down a spiral parking ramp.,200.9,110.4,392.2
+F397,light material,Show a diamond casting shifting pinpoints of light on paper.,171.4,94.9,271.9
+F398,matter,Show a small dust devil gathering scraps of paper.,316.3,89.2,208.0
+F399,flexible,Show a garden trellis bending under a climbing vine.,149.4,100.0,305.6
+F400,agents life,Show a houseplant folding its leaves at dusk.,97.5,86.3,273.3
+F401,mechanics,Show a loose spanner spinning off a nut and falling onto a workbench.,116.2,102.2,264.1
+F402,light material,Show an amber vial rolling across a patch of sunlight.,157.5,91.7,249.8
+F403,matter,Show a cherry dropping into thick yogurt.,129.6,87.0,317.9
+F404,flexible,Show a dropped scarf folding over a chair.,171.5,96.1,
+F405,agents life,Show a suction robot transferring a glass tile onto a rack.,101.1,87.9,255.4
+F406,mechanics,Show a latch bar sliding into a gate keeper.,133.4,100.3,276.9
+F407,light material,Show a puddle reflecting the colored lights of a passing tram.,258.3,101.8,338.7
+F408,matter,Show fine ash drifting away from a spent sparkler.,86.0,,290.1
+F409,flexible,Show a paper fan folding in a steady pleated motion.,,117.8,250.8
+F410,agents life,Show a service robot delivering a cup on a swiveling tray.,178.5,92.4,271.2
+F411,mechanics,Show a retractable awning winding around its axle.,137.2,93.6,247.0
+F412,light material,Show a pearl turning under narrow window light.,126.2,87.5,323.3
+F413,matter,Show a trail of sawdust behind a sanding block.,132.1,114.2,227.1
+F414,flexible,Show a thick cushion recovering after a book is removed.,119.5,106.7,229.8
+F415,agents life,Show a rover climbing over a tilted wooden plank.,146.8,112.4,289.5
+F416,mechanics,Show a diving platform ratchet raising the springboard.,217.0,112.4,257.6
+F417,light material,Show a wet copper vessel slowly losing its condensation.,116.4,98.6,277.1
+F418,matter,Show rice grains sliding from a tipped measuring cup.,208.1,97.8,
+F419,flexible,Show a zipper opening a small canvas bag.,177.1,97.1,266.1
+F420,agents life,Show two robot arms assembling a wooden arch.,124.6,88.1,
+F421,mechanics,Show a cash drawer snapping open with coins sliding inside.,101.7,90.2,252.7
+F422,light material,Show a polished steel ladle reflecting a rotating fruit bowl.,160.6,101.3,260.4
+F423,matter,Show bubbles breaking on the surface of a hot spring.,168.7,128.5,335.4
+F424,flexible,Show a willow branch dipping into a stream.,192.6,92.8,354.8
+F425,agents life,Show a robot hand turning a book page by its corner.,136.4,105.9,245.2
+F426,mechanics,Show a manual bicycle pump inflating a flat tire.,129.3,103.1,252.2
+F427,light material,Show an enamel cup turning to reveal a small chip in the rim.,139.0,127.0,294.8
+F428,matter,Show lime juice dripping from a cut wedge.,108.8,91.0,282.1
+F429,flexible,Show a flexible tape wrapping around a parcel.,132.6,109.7,250.1
+F430,agents life,Show a robot dog crouching to clear a low gate.,169.5,81.9,265.5
+F431,mechanics,Show a lipstick bullet rising as its base twists.,92.7,80.5,289.6
+F432,light material,Show a white curtain changing color as a neon sign switches on.,119.8,101.1,306.5
+F433,matter,Show a loose heap of gravel pouring down a chute.,107.0,87.5,257.3
+F434,flexible,Show a kite tail rippling during a turn.,125.3,81.1,172.2
+F435,agents life,Show an adult adjusting a pair of round glasses.,195.7,92.3,272.7
+F436,mechanics,Show a camera aperture closing around a bright point.,98.2,93.3,275.2
+F437,light material,Show a glittering stone moving beneath rippled water.,216.6,82.2,363.0
+F438,matter,Show a stream of sesame seeds settling in a spoon.,140.8,81.8,279.5
+F439,flexible,Show a long tassel swinging from a doorway.,121.0,101.0,278.8
+F440,agents life,Show an adult pouring tea with both hands.,735.4,98.9,271.9
+F441,mechanics,Show a self-inking stamp flipping as it presses onto paper.,145.9,110.0,264.7
+F442,light material,Show an arched stained glass window casting tones across worn steps.,162.2,92.5,276.5
+F443,matter,Show an orange ice pop dripping in sunlight.,81.2,85.7,278.8
+F444,flexible,Show a mattress dipping under a rolling weight.,136.4,84.5,239.4
+F445,agents life,Show an adult practicing a slow fencing lunge.,99.0,101.3,291.2
+F446,mechanics,Show a scissor lift elevating a small storage crate.,94.3,85.4,264.6
+F447,light material,Show a brushed steel watch band bending under a strip light.,118.8,93.8,241.3
+F448,matter,Show a plume of black ink dispersing in a jar.,132.9,92.8,376.4
+F449,flexible,Show a mesh grocery bag stretching as an orange drops in.,,88.3,274.5
+F450,agents life,Show an adult yawning and then blinking.,143.2,88.1,205.4
+F451,mechanics,Show a circular knitting machine turning its hooked needles.,150.3,95.7,290.5
+F452,light material,Show a pearl button rolling over black velvet.,91.0,75.1,270.5
+F453,matter,Show pancake batter spreading in a pan.,113.5,84.6,258.2
+F454,flexible,Show a tortilla being wrapped around a filling.,141.5,,287.7
+F455,agents life,Show a crane bird taking two careful steps through reeds.,115.0,86.3,259.0
+F456,mechanics,Show a drawer sliding shut on ball bearings.,184.3,96.3,252.5
+F457,light material,Show a purple glow stick cracking and filling with light.,,80.4,289.0
+F458,matter,Show a puff of powdered sugar landing on a pastry.,89.6,95.0,358.5
+F459,flexible,Show a violin string vibrating after a pluck.,99.6,95.0,246.1
+F460,agents life,Show a hedgehog retreating into a ball.,160.1,95.5,264.1
+F461,mechanics,Show a bread slicer turning a loaf into even slices.,,95.0,240.3
+F462,light material,Show a solar garden lamp switching on at dusk.,113.0,91.2,435.3
+F463,matter,Show a jam nozzle filling a miniature glass jar.,105.3,87.3,328.2
+F464,flexible,Show a snow-loaded pine branch springing upward.,123.5,92.5,261.5
+F465,agents life,Show a ladybird taking flight from a petal.,151.3,88.8,313.4
+F466,mechanics,Show a rail switch shifting before a carriage crosses.,175.5,105.4,269.9
+F467,light material,Show a dirty windshield clearing along a wiper arc.,187.4,,
+F468,matter,Show whitewater curling around a river stone.,147.6,,261.7
+F469,flexible,Show a wool cap stretching over a wooden form.,,94.7,249.1
+F470,agents life,Show a mantis raising its forelegs.,99.4,96.7,268.6
+F471,mechanics,Show a swing bridge turning to admit a narrow boat.,108.0,101.7,280.8
+F472,light material,Show a scratched leather case rotating near a window.,154.9,100.7,302.0
+F473,matter,Show a jet of coffee striking the side of a mug.,103.1,99.0,265.8
+F474,flexible,Show a thin vinyl sheet fluttering over a vent.,120.2,116.9,255.3
+F475,agents life,Show a lizard extending its tongue toward a bug.,134.4,121.1,293.0
+F476,mechanics,Show a collapsible chair locking upright.,123.1,101.4,255.2
+F477,light material,Show a moving spotlight revealing a transparent embossed seal.,96.7,,310.7
+F478,matter,Show a streak of wet paint dragged across dry linen.,,96.4,236.1
+F479,flexible,Show a tent pole bending as a guy line tightens.,216.0,89.3,193.7
+F480,agents life,Show a shrimp darting backward near coral.,88.9,107.9,729.2
+F481,mechanics,Show a tape measure rewinding to its housing.,113.4,95.4,252.3
+F482,light material,Show a golden foil wrapper being slowly unrolled.,117.8,85.4,259.5
+F483,matter,Show a flask releasing a low cloud over a tabletop.,198.8,84.3,
+F484,flexible,Show a rubber suction cup peeling away from tile.,,94.8,305.8
+F485,agents life,Show a black cat stretching after a nap.,229.5,86.9,229.9
+F486,mechanics,Show a potato peeler removing a single long strip.,160.8,92.0,246.6
+F487,light material,Show a spinning coin casting a contracting oval shadow.,156.9,98.0,247.3
+F488,matter,Show snow sliding off a pitched roof.,125.7,106.7,341.2
+F489,flexible,Show a hose uncoiling under water pressure.,147.0,88.4,227.7
+F490,agents life,Show a snail crossing a wet stone.,137.5,119.8,274.8
+F491,mechanics,Show a mortise lock bolt extending as the key turns.,176.4,95.2,255.4
+F492,light material,Show a flickering oil lamp seen through etched glass.,110.5,,287.2
+F493,matter,Show water bursting from a punctured garden hose.,118.7,82.8,237.2
+F494,flexible,Show a streamer winding around a turning post.,112.9,83.3,247.7
+F495,agents life,Show a dragonfly settling onto a reed.,217.7,90.1,233.1
+F496,mechanics,Show a buckled train wheel wobbling on its test rig.,130.0,93.2,301.2
+F497,light material,Show the distorted lettering behind a rotating cylindrical bottle.,142.8,92.7,318.1
+F498,matter,Show a bath bomb fizzing into pink clouds.,157.4,91.0,429.1
+F499,flexible,Show a map unfolding on a windy bench.,135.4,92.9,247.8
+F500,agents life,Show a flower closing at sunset.,173.4,84.0,261.7
+F501,mechanics,Show a steamboat paddle wheel entering and leaving the water.,116.2,106.3,269.4
+F502,light material,Show a sliding sunroof sending a strip of light across a seat.,109.6,108.1,267.1
+F503,matter,Show a continuous sheet of water falling over a flat weir.,168.6,99.8,311.5
+F504,flexible,Show an accordion bellows expanding and contracting twice.,149.5,85.7,262.3
+F505,agents life,Show a small wheeled robot tracing a line through a fork.,130.2,95.4,235.9
+F506,mechanics,Show a bronze door knocker striking a plate twice.,159.5,94.5,248.7
+F507,light material,Show a rotating glass sculpture splitting a beam into colored streaks.,145.5,110.0,300.2
+F508,matter,Show purple juice mixing with crushed ice.,144.6,92.9,448.9
+F509,flexible,Show a latex glove filling with air.,167.9,94.3,265.8
+F510,agents life,Show a six-axis robot screwing a cap onto a bottle.,105.8,,280.2
+F511,mechanics,Show a drawer safe spinning its combination dial and opening.,153.0,91.8,264.2
+F512,light material,Show a translucent wax seal being backlit for inspection.,131.9,96.3,
+F513,matter,Show fresh mulch falling off a tipping shovel.,121.0,98.7,241.7
+F514,flexible,Show a piece of string threading through a pulley eye.,110.4,,249.7
+F515,agents life,Show a sorting robot flipping a blue token face up.,,98.9,234.4
+F516,mechanics,Show a spinning top hopping across a seam.,142.3,89.9,243.8
+F517,light material,Show a curved train window reflecting passing platform lights.,177.0,90.0,278.1
+F518,matter,Show a beach wave filling a footprint.,178.8,92.0,287.5
+F519,flexible,Show a soft silicone mold peeling off a star shape.,152.5,119.1,281.8
+F520,agents life,Show a robot arm using tweezers to place a fuse.,103.9,103.1,250.0
+F521,mechanics,Show a curling stone grazing another and deflecting.,93.4,80.1,274.2
+F522,light material,Show a salt lamp brightening from inside.,98.4,102.7,344.8
+F523,matter,Show soup boiling over one edge of a saucepan.,225.0,85.6,270.5
+F524,flexible,Show a fabric banner billowing around a pole.,143.2,106.8,196.6
+F525,agents life,Show a welding robot following a curved seam.,134.2,,
+F526,mechanics,Show a sheet metal brake bending a flat strip to a right angle.,109.1,119.9,281.1
+F527,light material,Show a shoe polish brush leaving a glossy path across leather.,141.4,107.7,319.3
+F528,matter,Show a hollow egg cracking and spilling its contents.,161.0,87.7,252.8
+F529,flexible,Show a puppy toy deforming under a wooden block.,137.3,90.2,226.7
+F530,agents life,Show a miniature drone lifting off a landing mat.,112.0,82.1,241.9
+F531,mechanics,Show a fan of wooden dominoes splitting into two falling paths.,172.6,96.8,263.2
+F532,light material,Show a metal pin casting a long shadow over a dial.,126.1,79.2,243.9
+F533,matter,Show a fountain pen leaving a pool of ink on cotton paper.,135.7,90.3,257.6
+F534,flexible,Show a springy ruler vibrating over the edge of a table.,132.6,82.9,233.5
+F535,agents life,Show an adult kneading a small piece of dough.,,87.7,290.0
+F536,mechanics,Show a milk crate moving along rollers to a stop gate.,93.8,90.7,269.6
+F537,light material,Show a rotating brushed brass cylinder with a dark engraved scale.,116.2,84.2,234.7
+F538,matter,Show a sandcastle turret crumbling into a shallow tide.,216.6,102.8,253.5
+F539,flexible,Show a bundle of reeds bending under a passing hand.,136.0,112.0,262.4
+F540,agents life,Show an adult holding back a laugh then smiling.,235.2,95.7,264.2
+F541,mechanics,Show a mail slot swinging back after an envelope passes.,142.4,107.2,282.6
+F542,light material,Show a camouflaged moth becoming visible as the light angle changes.,139.9,90.6,256.0
+F543,matter,Show a spray of wet grit from a rolling tire.,241.9,90.5,258.8
+F544,flexible,Show a beanbag chair settling under a heavy box.,,,436.6
+F545,agents life,Show an adult folding a letter in thirds.,282.7,101.0,256.6
+F546,mechanics,Show a tine of a music box snapping off a moving pin.,187.8,97.2,307.1
+F547,light material,Show the silhouette of a leaf moving behind thin paper.,101.5,,250.2
+F548,matter,Show brown leaves gathering in a drain eddy.,,89.9,323.8
+F549,flexible,Show the loop of a skipping rope passing beneath two feet.,,96.2,211.0
+F550,agents life,Show an adult bending down to tie a bootlace.,118.9,84.2,254.3
+F551,mechanics,Show a hand drill turning a bit through soft pine.,123.2,80.6,234.9
+F552,light material,Show a turning ice cube showing tiny internal cracks.,225.3,97.9,322.4
+F553,matter,Show ground pepper scattering over white soup.,104.2,88.9,254.0
+F554,flexible,Show a flexible photo print sliding into a frame.,122.0,77.6,281.4
+F555,agents life,Show a duck dipping its bill underwater.,,91.5,272.3
+F556,mechanics,Show a desk stapler driving a staple through blue paper.,114.2,90.6,226.6
+F557,light material,Show a frosty mirror clearing under a fingertip.,130.4,101.2,
+F558,matter,Show drops collecting and running down a tent window.,101.7,88.8,344.6
+F559,flexible,Show a folded paper cup opening and filling.,122.3,91.4,271.7
+F560,agents life,Show a parrot climbing down a wooden perch.,95.5,96.4,278.8
+F561,mechanics,Show a guillotine cutter trimming a strip from a poster.,131.1,103.9,254.6
+F562,light material,Show a tungsten filament heating from dull red to white.,119.8,88.5,379.6
+F563,matter,Show a hot drink sending wispy steam past its handle.,,77.3,263.4
+F564,flexible,Show a hanging basket swinging on three cords.,,80.9,
+F565,agents life,Show a mouse squeezing under a tilted tin.,139.5,96.4,243.7
+F566,mechanics,Show a crane boom telescoping outward with a hanging hook.,132.5,95.6,213.7
+F567,light material,Show a rotating chrome faucet reflecting a checkered backsplash.,123.6,96.1,313.7
+F568,matter,Show a mound of lentils collapsing into a scoop mark.,130.3,113.0,321.7
+F569,flexible,Show a feather flexing against a brush.,299.2,,226.9
+F570,agents life,Show a rabbit cleaning its ears.,102.2,87.5,243.4
+F571,mechanics,Show a heavy anchor dropping from a bow roller.,143.6,88.7,252.8
+F572,light material,Show a plastic ruler magnifying the text below as it slides.,133.6,,249.9
+F573,matter,Show a spoon breaking a layer of caramelized sugar.,105.4,93.6,278.4
+F574,flexible,Show a leather satchel strap tightening around a buckle.,155.6,108.3,279.5
+F575,agents life,Show a horse flicking its tail and turning its ears.,104.7,87.7,257.7
+F576,mechanics,Show a retractable lens cap opening in four petals.,160.2,136.4,291.0
+F577,light material,Show a changing rainbow on the edge of a tilted shell.,199.7,109.5,361.6
+F578,matter,Show icing flowing down the sides of a cupcake.,167.3,88.5,308.2
+F579,flexible,Show a thin braided cable bending through a guide.,118.5,117.9,
+F580,agents life,Show a seahorse curling its tail around sea grass.,164.4,95.5,285.3
+F581,mechanics,Show a chain conveyor lifting a pair of empty buckets.,103.5,95.6,307.1
+F582,light material,Show sunlight catching the moving edges of black sequins.,155.4,108.7,255.6
+F583,matter,Show small pebbles kicked aside by a boot.,124.6,86.5,230.8
+F584,flexible,Show a cloth napkin twisting into a spiral.,169.7,103.7,271.6
+F585,agents life,Show a caterpillar inching across a twig.,133.8,81.7,289.8
+F586,mechanics,Show a storm drain grate being lifted edge first.,117.7,93.2,249.8
+F587,light material,Show a moving red light reflected by a white tiled wall.,95.2,98.2,259.0
+F588,matter,Show a cloud of flour drifting through a narrow sunbeam.,126.2,81.1,
+F589,flexible,Show a towel falling across a metal rail.,110.7,88.1,293.2
+F590,agents life,Show a fox leaping into fresh snow.,133.9,95.5,342.6
+F591,mechanics,Show a ball bearing circling a curved funnel and escaping.,141.2,99.0,281.7
+F592,light material,Show a transparent acrylic drawer sliding under a reading light.,135.7,99.9,290.7
+F593,matter,Show a thick drop of honey stretching between two spoons.,151.3,97.1,244.3
+F594,flexible,Show the strings on a tennis racket deflecting a ball.,,82.2,232.1
+F595,agents life,Show a praying mantis swaying with a blade of grass.,111.4,85.0,284.5
+F596,mechanics,Show an axle brake slowing a striped flywheel to a stop.,154.2,97.8,255.8
+F597,light material,Show a gold medal pivoting on a ribbon under strong side lighting.,151.2,101.9,251.1
+F598,matter,Show a trail of bubbles following a diving toy submarine.,106.2,90.7,228.8
+F599,flexible,Show a thin tent fly snapping in a crosswind.,116.9,87.7,239.4
+F600,agents life,Show a morning glory blooming in time lapse.,126.3,82.0,238.4
+F601,mechanics,Show a small hydraulic jack lifting one corner of a car.,213.1,99.2,260.8
+F602,light material,Show a spinning glass globe bending the view of a distant window.,145.2,87.4,315.8
+F603,matter,Show oil drops forming separate rings on water.,96.3,79.5,235.3
+F604,flexible,Show a slack hammock tightening as a book lands in it.,,,254.2
+F605,agents life,Show a robot arm retrieving a capsule from a sliding tray.,117.9,,241.8
+F606,mechanics,Show a rolling pin flattening a mound of clay.,125.3,,
+F607,light material,Show a rotating brass music stand reflecting a stage light.,107.5,94.7,274.5
+F608,matter,Show steam condensing on a tilted pot lid.,144.3,109.9,330.9
+F609,flexible,Show a bouncing inflatable ball dimpling on impact.,100.8,92.9,269.7
+F610,agents life,Show a mobile robot stopping at a crosswalk.,179.9,90.7,254.9
+F611,mechanics,Show a pair of countersunk screws dropping through a sorting plate.,,84.5,286.6
+F612,light material,Show a peeled orange turning in shallow sidelight.,136.1,100.5,
+F613,matter,Show a mound of salt dissolving in a whirlpool.,131.4,98.0,339.0
+F614,flexible,Show a bent twig snapping straight when released.,124.2,92.6,277.1
+F615,agents life,Show a robotic hand passing a cube to another hand.,146.3,88.9,239.6
+F616,mechanics,Show a windmill changing direction as its tail swings.,105.4,98.7,225.7
+F617,light material,Show a small lantern reflected in a teapot lid.,130.9,106.8,258.4
+F618,matter,Show a lemon slice splashing into a full glass.,123.0,94.6,274.9
+F619,flexible,Show a frilled curtain wrapping around a window latch.,157.1,106.6,340.7
+F620,agents life,Show an inspection robot rolling along a narrow pipe.,139.7,94.4,320.8
+F621,mechanics,Show a bicycle chain jumping back onto a sprocket.,155.0,144.2,316.7
+F622,light material,Show the changing shadow of a slatted blind rolling up.,,92.8,305.8
+F623,matter,Show a dense cloud of smoke escaping from a snuffed match.,126.0,83.0,533.5
+F624,flexible,Show a ribbon curling under a scissor edge.,124.6,103.2,244.7
+F625,agents life,Show a robot placing three identical cups inside one another.,161.5,113.5,263.3
+F626,mechanics,Show a three-section ladder extending up a wall.,171.4,102.7,321.0
+F627,light material,Show a moving train light gliding along steel rails.,203.5,102.8,355.3
+F628,matter,Show sand falling through a fist onto wet pavement.,87.2,81.2,245.8
+F629,flexible,Show a rubber swimming cap stretching over a wooden sphere.,102.5,,262.3
+F630,agents life,Show a gripper picking up a soft pouch with compliant fingertips.,147.7,86.4,232.3
+F631,mechanics,Show a crank pencil sharpener producing a shaving.,171.2,97.5,250.4
+F632,light material,Show a bright yellow raincoat darkening under falling drops.,93.7,76.1,241.9
+F633,matter,Show a ladle pouring dark syrup over stacked pancakes.,103.5,88.8,244.6
+F634,flexible,Show a soft leather pouch folding closed with a drawstring.,,92.0,251.2
+F635,agents life,Show an adult setting a table with a fork and knife.,,95.6,255.9
+F636,mechanics,Show a marble knocking the last ball out of a row in a groove.,106.9,97.2,268.3
+F637,light material,Show a spinning holographic sticker flashing different hues.,118.2,119.0,251.9
+F638,matter,Show popcorn kernels bursting in a clear pot.,118.8,92.5,307.2
+F639,flexible,Show a bundle of electrical wires folding around a corner.,148.7,99.5,
+F640,agents life,Show an adult arching one eyebrow in surprise.,146.8,112.6,279.4
+F641,mechanics,Show a triggered mousetrap closing over a pencil.,102.9,96.5,247.8
+F642,light material,Show a translucent jade bracelet rotating over red silk.,130.1,84.2,325.9
+F643,matter,Show round candies funneling through a narrow gap.,105.4,100.5,265.8
+F644,flexible,Show a parasol canopy collapsing into pleats.,138.7,106.2,266.4
+F645,agents life,Show an adult stepping over a low barrier.,117.9,86.4,274.7
+F646,mechanics,Show a luggage carousel steering a suitcase around a corner.,103.0,94.7,336.1
+F647,light material,Show a gold rim catching light as a plate turns.,175.8,102.2,257.6
+F648,matter,Show a scoop of ice cream softening at the edges.,161.3,88.1,312.0
+F649,flexible,Show a braided rope ladder swaying against a wall.,129.0,83.9,245.7
+F650,agents life,Show an adult playing a short drum roll.,140.3,89.0,266.2
+F651,mechanics,Show a manual paper punch cutting two holes.,165.2,101.9,250.3
+F652,light material,Show a passing headlight revealing raindrops on a dark window.,150.8,97.6,322.2
+F653,matter,Show a bubble of molten glass slowly swelling.,129.5,81.4,428.2
+F654,flexible,Show a collapsible drinking cup extending ring by ring.,144.6,100.5,291.6
+F655,agents life,Show a diving otter making a sudden underwater turn.,110.1,90.4,
+F656,mechanics,Show a subway turnstile indexing after a push.,111.6,98.1,368.8
+F657,light material,Show a moving specular line crossing a glazed green tile.,86.6,72.3,261.0
+F658,matter,Show a thin crack spreading across a freezing pond.,77.2,82.8,347.6
+F659,flexible,Show a card springing from a bent deck.,,106.8,248.2
+F660,agents life,Show a chimp peeling a banana.,116.9,102.8,255.7
+F661,mechanics,Show a small excavator emptying its bucket into a truck.,125.6,101.9,271.0
+F662,light material,Show the color of a bronze coin changing in a solution.,125.4,91.8,407.7
+F663,matter,Show a bubble raft breaking apart in the breeze.,137.3,91.6,271.1
+F664,flexible,Show a towel wringing water out with a twisting motion.,141.3,83.8,223.9
+F665,agents life,Show a hummingbird pulling away from a flower.,119.2,84.7,265.4
+F666,mechanics,Show a hinged hatch closing flush on a boat deck.,222.7,92.1,
+F667,light material,Show a matte clay surface becoming glossy as water spreads.,138.3,78.2,292.1
+F668,matter,Show a cascade of tiny shell fragments from a tipped tray.,147.0,93.8,
+F669,flexible,Show a soft brush tip sweeping across a page.,,113.1,325.8
+F670,agents life,Show a tortoise reaching for a strawberry.,102.5,102.5,343.4
+F671,mechanics,Show a four-bar linkage tracing a loop with its pen.,117.7,121.5,261.1
+F672,light material,Show a clear bead magnifying the woven fibers beneath it.,,113.1,355.5
+F673,matter,Show a flood of colored beads parting around two stakes.,122.8,125.0,317.4
+F674,flexible,Show a paper straw bending at its ribbed joint.,127.6,88.9,236.5
+F675,agents life,Show a gecko running up vertical glass.,144.4,,347.7
+F676,mechanics,Show a toaster ejecting two browned slices.,116.9,84.0,237.2
+F677,light material,Show a revolving globe lit from just one side.,156.2,95.7,232.9
+F678,matter,Show a dust cloud settling on a black shelf.,128.1,,454.2
+F679,flexible,Show a bedsheet catching over the corner of a bed.,155.6,96.6,
+F680,agents life,Show a panda rolling down a grassy slope.,141.0,97.0,408.2
+F681,mechanics,Show a heavy iron bell swinging its clapper into the rim.,153.1,97.1,253.3
+F682,light material,Show a spotlight sliding along a scratched black piano.,111.8,101.2,312.6
+F683,matter,Show a row of glistening droplets merging on a petal.,181.6,94.6,275.0
+F684,flexible,Show a long strip of film whipping off a reel.,129.3,101.3,271.2
+F685,agents life,Show a woodpecker tapping a tree trunk.,,92.0,288.5
+F686,mechanics,Show a rocking chair settling on a wooden floor.,174.9,86.1,284.2
+F687,light material,Show a rotating tin of tea with embossed copper leaves.,97.9,97.1,279.8
+F688,matter,Show a foam cap flowing down the side of a glass.,110.6,88.9,315.0
+F689,flexible,Show a willow basket handle bending under weight.,,,282.8
+F690,agents life,Show a koi turning under a lily pad.,231.6,,287.6
+F691,mechanics,Show a telescoping antenna retracting into a radio.,104.5,96.7,245.8
+F692,light material,Show a red canopy throwing colored light across a face.,145.0,109.5,265.7
+F693,matter,Show a blob of wax dripping from a seal onto an envelope.,108.7,97.2,242.1
+F694,flexible,Show a trampoline bed bouncing a flat metal disk.,100.2,90.6,243.4
+F695,agents life,Show a squirrel digging up a nut.,143.4,,379.6
+F696,mechanics,Show an electric screwdriver reversing a threaded fastener.,128.7,89.1,253.7
+F697,light material,Show a bicycle reflector flashing as its wheel turns.,105.6,96.3,269.2
+F698,matter,Show a light shower striking an open umbrella.,90.1,89.3,294.3
+F699,flexible,Show a long flexible ruler curling around a jar.,171.8,92.3,272.5
+F700,agents life,Show a shy fern curling its leaves inward.,135.8,86.0,264.7
+F701,mechanics,Show a brass sextant arm rotating to meet a sight line.,320.4,97.6,259.8
+F702,light material,Show a colored glass mobile scattering patterns across a wall.,110.8,103.0,231.6
+F703,matter,Show a hot waffle iron opening with a burst of steam.,283.8,98.1,285.1
+F704,flexible,Show a book spine flexing as its pages fan open.,149.1,97.4,272.3
+F705,agents life,Show a robot stacking thin ceramic tiles with a suction cup.,93.9,94.4,274.0
+F706,mechanics,Show a claw hammer levering a bent nail from pine.,277.6,,221.3
+F707,light material,Show a diamond cutter turning a faceted gem under a lamp.,215.4,112.0,342.8
+F708,matter,Show thick tomato sauce bubbling around a spoon.,105.0,94.2,270.2
+F709,flexible,Show a gossamer veil lifting from a bronze bust.,134.3,,246.9
+F710,agents life,Show a factory robot turning over a pancake with a spatula.,116.4,95.4,271.7
+F711,mechanics,Show a toy windup mouse scurrying as its key unwinds.,106.9,82.6,273.6
+F712,light material,Show a red laser dot moving through frosted acrylic.,92.6,81.9,311.6
+F713,matter,Show a handful of beans spilling from a torn paper bag.,110.4,88.9,248.2
+F714,flexible,Show a loose sock sliding down a slanted pole.,140.0,88.9,324.7
+F715,agents life,Show a robot sliding a letter under a door.,,95.4,
+F716,mechanics,Show a metal saw blade cutting a slot into wood.,127.9,79.6,241.6
+F717,light material,Show a yellow lampshade throwing a stripe of light through a tear.,200.6,96.5,278.3
+F718,matter,Show a raft of ice chips drifting apart.,130.0,77.0,294.6
+F719,flexible,Show a drawstring net closing around a ball.,135.8,97.6,293.2
+F720,agents life,Show an underwater robot sampling a stone from the sea floor.,94.0,95.9,268.5
+F721,mechanics,Show a telescope tracking a bright rising moon.,126.8,89.2,196.5
+F722,light material,Show a thin crystal coaster rotating over black lines.,135.7,100.4,319.9
+F723,matter,Show a cloud of fine spray around a turning propeller.,158.8,84.0,243.2
+F724,flexible,Show a rubber duck squeezing through a ring.,229.1,,287.2
+F725,agents life,Show a robot vacuum navigating around a fallen shoe.,124.1,104.4,247.8
+F726,mechanics,Show a small drawbridge raising both halves.,227.6,100.9,386.1
+F727,light material,Show a chrome mixer turning under warm kitchen lights.,134.6,100.2,296.8
+F728,matter,Show a wave breaking around a lighthouse base.,116.6,,245.1
+F729,flexible,Show an archer drawing a recurve bow.,132.1,91.4,283.0
+F730,agents life,Show a robotic camera tracking a bouncing tennis ball.,136.9,89.0,240.9
+F731,mechanics,Show a railway signal arm snapping down before a passing train.,443.0,85.7,309.8
+F732,light material,Show a gold chain sparkling as it falls onto felt.,167.3,94.9,258.1
+F733,matter,Show a shampoo pump releasing a curl of gel.,,100.2,291.0
+F734,flexible,Show a paper kite buckling in a gust.,99.3,78.3,181.3
+F735,agents life,Show an adult pinching clay into a bowl.,213.3,101.6,259.9
+F736,mechanics,Show a spoon balancing on a rolling cylinder then tipping.,124.1,91.9,230.1
+F737,light material,Show a soap film drifting through iridescent colors.,129.3,90.7,314.6
+F738,matter,Show dust shaken from an old wool rug.,176.9,108.8,257.5
+F739,flexible,Show a cloth shopping bag collapsing onto a table.,,98.8,285.4
+F740,agents life,Show an adult cupping one ear to listen.,114.0,109.1,274.7
+F741,mechanics,Show a rotating drum separating small stones through slots.,188.7,117.8,263.3
+F742,light material,Show a passing cloud dimming a sundial.,94.4,74.9,277.6
+F743,matter,Show a spoon stirring a swirl of milk into tea.,103.6,97.6,280.2
+F744,flexible,Show a net curtain stirring near a radiator.,100.1,102.5,341.1
+F745,agents life,Show an adult shifting a backpack onto both shoulders.,116.2,120.0,263.1
+F746,mechanics,Show the hinged fins of a folding drone swinging out.,218.7,95.6,253.0
+F747,light material,Show a misaligned pair of mirrors swinging into parallel.,141.0,93.1,322.6
+F748,matter,Show a falling stone displacing a bed of dry sand.,118.4,84.6,234.0
+F749,flexible,Show a floor mat curling back at the corner.,100.1,84.6,255.2
+F750,agents life,Show an adult leaning into a bowling release.,144.4,101.5,367.6
+F751,mechanics,Show a record changer lowering a new disc onto the platter.,332.8,101.3,244.1
+F752,light material,Show a black silk tie changing sheen as it twists.,94.1,86.2,232.3
+F753,matter,Show a handful of crushed berries releasing juice.,164.2,125.0,294.2
+F754,flexible,Show a padded glove folding into a fist.,137.7,113.9,260.1
+F755,agents life,Show a kitten batting at a moving ribbon.,116.0,96.6,
+F756,mechanics,Show a double door swinging open in opposite directions.,124.4,107.1,334.3
+F757,light material,Show a fogged camera lens slowly coming clear.,87.2,83.2,198.2
+F758,matter,Show a loose strand of melted cheese stretching and snapping.,103.6,94.1,235.2
+F759,flexible,Show a leather drumhead flexing beneath a mallet.,138.9,89.9,253.7
+F760,agents life,Show an elephant lifting a branch with its trunk.,102.9,90.6,254.9
+F761,mechanics,Show an office chair lifting on a pneumatic column.,90.9,86.4,255.7
+F762,light material,Show a spinning translucent resin die with embedded flakes.,189.0,97.5,332.1
+F763,matter,Show a scoop lifting crushed ice from a bucket.,150.4,103.3,
+F764,flexible,Show a screen door mesh springing back after a tap.,,94.5,275.1
+F765,agents life,Show a flamingo tucking its head under one wing.,91.9,89.8,252.2
+F766,mechanics,Show a camera slider reaching the end of its track and reversing.,111.4,88.8,272.7
+F767,light material,Show a metallic thermos lid reflecting a rotating checkerboard.,136.1,93.0,300.0
+F768,matter,Show a stream of molten metal entering a mold.,120.2,116.7,282.5
+F769,flexible,Show a yoga band stretching between two moving pegs.,118.2,107.1,278.6
+F770,agents life,Show a swan landing on a pond.,190.1,107.7,240.0
+F771,mechanics,Show a bottle opener prying up a crimped cap.,214.9,105.3,266.9
+F772,light material,Show a bright spot traveling around the rim of a silver bowl.,116.3,94.9,330.4
+F773,matter,Show rainwater overflowing a roof gutter.,162.3,111.7,272.8
+F774,flexible,Show a brush bending as it enters a narrow jar.,104.4,91.2,325.2
+F775,agents life,Show a hermit crab backing into a shell.,104.8,100.0,356.3
+F776,mechanics,Show a water meter turbine spinning with increasing flow.,107.8,100.5,390.3
+F777,light material,Show a car mirror tilting to reveal a line of trees.,129.8,99.9,275.0
+F778,matter,Show a cracked pipe leaking a fine mist.,104.3,75.5,255.3
+F779,flexible,Show a flexible tripod leg wrapping around a railing.,134.5,136.6,287.9
+F780,agents life,Show an otter turning a shell in its paws.,176.6,88.6,250.0
+F781,mechanics,Show a toy car suspension compressing over a speed bump.,,101.6,274.0
+F782,light material,Show a disc of red glass casting a colored caustic.,271.9,92.1,278.9
+F783,matter,Show a mound of tiny glass beads shifting as a tray tips.,153.7,108.3,345.5
+F784,flexible,Show a rubber gasket being stretched over a pipe.,122.2,103.3,269.4
+F785,agents life,Show a moth folding its wings flat.,133.9,89.8,250.5
+F786,mechanics,Show a retractable landing wheel folding into a plane.,127.7,86.5,235.6
+F787,light material,Show a candle flame seen through a moving magnifying glass.,150.6,87.2,272.1
+F788,matter,Show a sugar glaze setting over the edge of a tart.,158.3,85.2,305.7
+F789,flexible,Show an open newspaper flapping in a breeze.,141.9,107.9,229.9
+F790,agents life,Show a snail withdrawing its antennae on contact.,110.3,83.4,251.7
+F791,mechanics,Show a laundry basket rolling off a small trolley.,117.7,86.4,273.8
+F792,light material,Show a yellow streetlight revealing the wet texture of a curb.,199.6,97.3,273.9
+F793,matter,Show steam rising through the vents of a bamboo steamer.,144.7,83.1,329.1
+F794,flexible,Show a plant stem bowing under a landing bug.,,83.5,231.3
+F795,agents life,Show a seal sliding off an ice floe.,124.8,104.0,241.6
+F796,mechanics,Show a small desk lamp articulating at two joints to aim downward.,102.0,88.2,262.1
+F797,light material,Show a beam revealing tiny scratches on a rotating black record.,130.9,107.4,257.3
+F798,matter,Show a falling droplet punching a hole in a foam layer.,129.8,101.6,347.5
+F799,flexible,Show a fabric conveyor belt sagging between rollers.,103.2,107.7,240.9
+F800,agents life,Show a vine wrapping around a slender stake.,127.2,80.5,264.0
+F801,mechanics,Show a vending lever turning to dispense a single gumball.,94.6,98.8,293.1
+F802,light material,Show a pearl earring swinging across a black velvet cushion.,111.8,89.4,258.2
+F803,matter,Show a pair of raindrops colliding on a car hood.,196.7,92.2,321.0
+F804,flexible,Show a foam block slowly extruding through a square hole.,208.7,85.5,254.2
+F805,agents life,Show a robot arm lifting a mug by its handle and setting it down.,,90.9,268.6
+F806,mechanics,Show a printer carriage pausing and reversing over a sheet.,89.0,95.5,230.1
+F807,light material,Show a spinning translucent marble bending a checker pattern.,96.8,92.1,306.3
+F808,matter,Show a stream of golden oil falling into a white bowl.,93.7,84.2,374.1
+F809,flexible,Show a delicate fabric rosette blooming as a cord is pulled.,,97.7,274.1
+F810,agents life,Show a small rover dropping a flag at a checkpoint.,153.2,81.9,230.3
+F811,mechanics,Show a narrow boat descending as a lock gate opens.,205.1,103.4,270.0
+F812,light material,Show a desk fan casting moving shadows across a stack of papers.,164.7,104.3,246.2
+F813,matter,Show a compressed air nozzle pushing flour into a ridge.,155.0,79.8,239.4
+F814,flexible,Show a cloth flag wrapping around its post.,116.3,87.5,216.8
+F815,agents life,Show a two-finger gripper closing on an upright pencil.,100.3,85.3,228.7
+F816,mechanics,Show a clapperboard snapping shut beside a film camera.,145.2,92.2,223.9
+F817,light material,Show a dark glass sphere reflecting a passing bicycle.,102.3,100.4,305.3
+F818,matter,Show fresh snow accumulating on the brim of a hat.,137.4,86.4,348.4
+F819,flexible,Show a bamboo mat rolling tightly around a rod.,112.0,89.6,242.4
+F820,agents life,Show a robotic foot stepping on a foam tile.,,89.6,235.1
+F821,mechanics,Show a tray of blocks tipping on a seesaw.,107.9,97.0,249.5
+F822,light material,Show a prismatic film shifting in color as it is tilted.,106.1,94.0,212.4
+F823,matter,Show a stream of water bending around a polished spoon.,117.7,93.5,251.3
+F824,flexible,Show a string of carnival lights swaying between trees.,124.2,86.8,277.5
+F825,agents life,Show a warehouse robot docking beneath a wheeled rack.,150.1,96.3,295.2
+F826,mechanics,Show a pendulum knocking over a pin and swinging back.,138.2,92.4,261.6
+F827,light material,Show a faceted perfume cap catching a crescent of light.,225.2,97.8,310.0
+F828,matter,Show a thin shell of chocolate cracking around a soft center.,132.6,92.7,283.3
+F829,flexible,Show a loose bow tie fluttering under a fan.,117.0,100.2,237.6
+F830,agents life,Show a robot wiping a round table along a spiral.,101.9,98.7,250.0
+F831,mechanics,Show a steel sphere rolling around a banked track.,92.8,84.6,263.8
+F832,light material,Show an illuminated sign reflected in a moving rain puddle.,141.0,84.3,295.9
+F833,matter,Show a ladle disturbing the foam on a broth.,251.8,94.4,270.3
+F834,flexible,Show a baseball mitt closing around an incoming ball.,152.1,100.5,249.1
+F835,agents life,Show an adult lifting a camera to one eye.,137.2,96.6,227.0
+F836,mechanics,Show a two-part vent opening to expose a spinning fan.,99.8,136.2,261.5
+F837,light material,Show a rotating cinnamon bun revealing a glossy sugar glaze.,137.8,87.8,322.5
+F838,matter,Show silt rising from a submerged boot print.,130.0,89.6,278.5
+F839,flexible,Show a tent door flapping open and shut.,108.6,86.5,270.0
+F840,agents life,Show an adult turning a page with one thumb.,194.8,115.1,263.8
+F841,mechanics,Show a clockwork bird rising from a cuckoo clock.,101.1,104.6,268.4
+F842,light material,Show a rolling brass screw showing nicks along its threads.,139.5,101.4,241.9
+F843,matter,Show a pile of chalk dust blowing off a slate.,,88.9,241.5
+F844,flexible,Show a long strip of paper feeding around a smooth cylinder.,140.8,104.2,250.0
+F845,agents life,Show an adult catching a falling hat before it lands.,228.4,93.2,286.1
+F846,mechanics,Show a thick gear rotating a rack to push a door open.,,106.0,271.8
+F847,light material,Show a sunbeam catching dust inside a rotating telescope tube.,129.7,109.9,329.8
+F848,matter,Show a wave sloshing against the end of a long trough.,,,311.8
+F849,flexible,Show a leather book jacket flexing at the corners.,116.5,95.5,245.8
+F850,agents life,Show an adult pausing to take a deep breath.,169.8,96.1,287.4
+F851,mechanics,Show a coin entering a slot and turning a counting wheel.,164.1,104.5,261.9
+F852,light material,Show a violet spotlight crossing a textured white plaster relief.,98.6,94.1,385.7
+F853,matter,Show two columns of colored smoke entwining.,255.0,97.6,576.9
+F854,flexible,Show the folds in a shirt straightening beneath a hot iron.,205.9,,229.1
+F855,agents life,Show a dog catching a tossed soft toy.,141.8,91.6,309.1
+F856,mechanics,Show a jackknife folding neatly into its handle.,189.9,92.0,262.6
+F857,light material,Show a bicycle wheel casting a changing shadow on a fence.,,97.1,248.9
+F858,matter,Show a tea bag releasing a dark plume in clear water.,151.3,,301.5
+F859,flexible,Show a piece of gum stretching from the sole of a shoe.,139.4,96.9,235.2
+F860,agents life,Show a pelican snapping its bill shut around water.,,89.7,266.6
+F861,mechanics,Show a sewing machine needle feeding fabric forward.,134.4,95.2,249.9
+F862,light material,Show a thin polished blade reflecting a line of candles.,168.3,,241.4
+F863,matter,Show an ice chip shedding droplets as it slides down a hot plate.,137.1,84.9,266.1
+F864,flexible,Show a stiff cable slowly unwinding from a winch.,111.7,88.5,290.2
+F865,agents life,Show a frog inflating its throat pouch.,117.8,93.9,305.7
+F866,mechanics,Show a folding footrest swinging out from a lounge chair.,116.8,96.7,293.5
+F867,light material,Show a glass harmonica rotating under shifting stage lights.,334.4,102.1,293.0
+F868,matter,Show a shower of tiny sparks cooling in flight.,115.0,,272.3
+F869,flexible,Show a shallow inflatable pool expanding as it fills.,182.8,85.1,264.2
+F870,agents life,Show a peacock slowly opening its tail.,218.9,107.5,302.8
+F871,mechanics,Show a passenger lift door stopping and reopening before a parcel.,85.1,106.9,294.7
+F872,light material,Show a scratched compass face catching a glimpse of the sky.,243.8,111.3,318.6
+F873,matter,Show a geyser spraying water above a rocky pool.,134.5,78.0,273.8
+F874,flexible,Show a bow of a wooden canoe flexing in a wave.,310.6,105.1,260.2
+F875,agents life,Show a cuttlefish flashing a traveling stripe.,253.9,88.5,240.1
+F876,mechanics,Show a weather vane spinning as the breeze changes direction.,125.9,101.2,
+F877,light material,Show a strip of mirror foil slowly creasing under a fingertip.,142.2,92.6,256.5
+F878,matter,Show a wet mop being pressed into a wringer.,344.3,97.5,247.1
+F879,flexible,Show a soft felt hat springing back into shape.,,81.7,250.6
+F880,agents life,Show a small goat climbing a rocky step.,,93.2,263.1
+F881,mechanics,Show a pair of tongs lifting a cube out of a tray.,136.8,88.1,262.7
+F882,light material,Show a bead of water gathering colored light as it rolls over a map.,95.5,88.6,237.9
+F883,matter,Show the bubbling head on a freshly poured fruit soda.,138.9,96.1,384.6
+F884,flexible,Show a bunch of fresh grass parting around a rolling apple.,163.5,101.3,268.9
+F885,agents life,Show a squirrel jumping between branches.,113.2,87.9,286.5
+F886,mechanics,Show a toaster oven rack extending as the door lowers.,96.9,89.5,279.0
+F887,light material,Show a crystal snowflake ornament casting tiny moving highlights.,151.3,131.7,312.6
+F888,matter,Show a thin drizzle of syrup spiraling onto a plate.,129.6,127.4,299.2
+F889,flexible,Show a rope knot tightening on a bollard.,133.2,119.6,288.3
+F890,agents life,Show a sea star rolling back onto its feet.,113.1,114.3,259.2
+F891,mechanics,Show a threaded micrometer closing around a steel pin.,107.4,84.9,261.5
+F892,light material,Show a lightbox brightening behind a cut paper silhouette.,99.7,98.3,313.4
+F893,matter,Show bright confetti pouring through a sieve.,124.8,87.4,231.7
+F894,flexible,Show a thin sail snapping from one side to the other.,114.5,119.5,229.0
+F895,agents life,Show a moth circling a porch light.,120.4,93.9,225.3
+F896,mechanics,Show a steel ball dropping onto a sprung scale.,116.6,90.5,248.9
+F897,light material,Show a black lacquered box rotating to show mother of pearl inlay.,143.9,90.3,
+F898,matter,Show a layer of ash breaking away from a glowing coal.,92.9,82.7,
+F899,flexible,Show a fishing rod bending sharply and then relaxing.,,122.8,262.3
+F900,agents life,Show a pair of mushrooms emerging from damp soil.,119.3,75.3,241.2
+F901,mechanics,Show a bronze telescope drawtube sliding into its housing.,100.5,93.4,229.5
+F902,light material,Show a lit match reflected in the bowl of a spoon.,214.9,111.3,241.1
+F903,matter,Show frost melting into beads on a metal handrail.,110.4,87.4,294.7
+F904,flexible,Show a canvas backpack bulging as a ball drops inside.,,90.2,244.6
+F905,agents life,Show a gripper passing a plastic ring over a vertical peg.,142.6,89.0,257.4
+F906,mechanics,Show a windup kitchen timer ringing as its pointer reaches zero.,112.4,102.1,278.1
+F907,light material,Show a glass chess knight sliding across two colored squares.,144.2,95.8,255.8
+F908,matter,Show foam breaking around the bow of a model boat.,150.5,95.8,251.6
+F909,flexible,Show a tent guy line vibrating after a gust.,,90.6,282.7
+F910,agents life,Show a robot picking up a whisk and stirring a bowl.,144.2,82.9,269.2
+F911,mechanics,Show a threaded bottle cap rolling in a circle and settling.,164.8,83.6,244.6
+F912,light material,Show sunlight slowly reaching the bottom of a copper pot.,147.1,79.0,303.7
+F913,matter,Show a small mudslide spreading across a rocky path.,160.2,92.8,273.1
+F914,flexible,Show a flexible shoe sole bending with a step.,,81.7,230.5
+F915,agents life,Show a drone wobbling before stabilizing in a gust.,132.1,86.4,243.3
+F916,mechanics,Show a chain hoist lowering a cast iron engine block.,,79.8,260.6
+F917,light material,Show a wet umbrella changing sheen as it turns.,161.7,91.0,238.3
+F918,matter,Show a thick column of liquid folding onto itself.,386.0,99.3,277.3
+F919,flexible,Show a thin banner sagging between two supports.,105.3,83.9,235.3
+F920,agents life,Show a mobile robot towing a tiny two-wheel trailer around a turn.,149.0,99.4,243.9
+F921,mechanics,Show a tricycle pedal driving the front wheel up a ramp.,226.1,93.8,249.8
+F922,light material,Show a small gilded frame throwing reflections on a painted wall.,138.6,99.4,249.6
+F923,matter,Show steam escaping through a crack in a dumpling.,,87.6,281.9
+F924,flexible,Show a foam pad taking the imprint of a hexagonal weight.,116.4,91.7,261.4
+F925,agents life,Show a robot hand rolling a ball between its fingers.,187.6,107.2,246.3
+F926,mechanics,Show a brass tap handle turning to release water.,94.2,88.0,296.6
+F927,light material,Show an illuminated fish tank casting ripples across its stand.,130.5,106.4,381.9
+F928,matter,Show a cup of tea sloshing as its saucer is carried.,244.3,93.3,244.2
+F929,flexible,Show an open notebook flexing as it falls onto a chair.,169.4,91.8,
+F930,agents life,Show a robot inspecting a circuit board with a moving probe.,185.5,88.5,238.7
+F931,mechanics,Show a geared toy crane slewing left with a suspended block.,168.4,82.2,232.5
+F932,light material,Show a frosted bottle revealing a moving silhouette behind it.,179.4,83.2,318.6
+F933,matter,Show a marble falling through a column of viscous syrup.,126.1,92.6,375.9
+F934,flexible,Show a wire basket bowing under several apples.,,91.4,239.4
+F935,agents life,Show an adult wiping fog from a mirror.,146.7,84.4,266.4
+F936,mechanics,Show a rolling shutter rising to reveal a parked scooter.,89.3,98.8,
+F937,light material,Show a kaleidoscope rotating through sixfold colored reflections.,110.4,112.2,264.2
+F938,matter,Show a clump of wet sand detaching from a shovel.,173.4,89.8,
+F939,flexible,Show a wet towel sliding off a hook.,119.0,100.5,341.6
+F940,agents life,Show an adult folding the arms of a pair of glasses.,120.6,110.8,264.4
+F941,mechanics,Show a pair of elevator counterweights passing one another.,89.7,96.9,309.1
+F942,light material,Show a turning silk spool showing a band of directional shine.,,81.7,
+F943,matter,Show a slow stream of tiny seeds filling a glass tube.,,88.0,318.5
+F944,flexible,Show a ribbon knot opening as one end is tugged.,133.5,112.2,276.1
+F945,agents life,Show an adult looking over one shoulder with a puzzled expression.,326.8,95.2,273.0
+F946,mechanics,Show a spring catch on a toolbox flipping open.,111.1,94.9,248.9
+F947,light material,Show a polished door handle reflecting a hand reaching for it.,223.8,101.8,336.6
+F948,matter,Show a puff of smoke curling around a bent wire.,125.8,82.2,452.6
+F949,flexible,Show a long red carpet unrolling down three stairs.,146.6,77.7,283.0
+F950,agents life,Show an adult lifting a heavy book onto a shelf.,,104.3,289.2
+F951,mechanics,Show a microscope stage rising under the objective lens.,107.8,,272.3
+F952,light material,Show a blue porcelain bowl turning to reveal hairline crazing.,104.6,87.6,380.7
+F953,matter,Show a trickle of milk winding through a bed of cereal.,108.6,,327.2
+F954,flexible,Show a tennis net catching a slow ball.,163.1,87.3,216.9
+F955,agents life,Show a robin tugging a worm from soil.,103.3,100.4,382.5
+F956,mechanics,Show a bicycle pump gauge needle climbing in short steps.,126.8,93.3,305.1
+F957,light material,Show a stage spotlight moving across a row of crystal cups.,196.2,88.8,381.9
+F958,matter,Show a water balloon bursting above a drain.,124.1,,266.6
+F959,flexible,Show a handkerchief folding into a pocket.,349.0,92.4,260.0
+F960,agents life,Show a small octopus squeezing into a jar.,127.1,100.9,283.1
+F961,mechanics,Show a watch crown moving the hands through one hour.,91.2,97.1,304.4
+F962,light material,Show a headlight beam sweeping through a dusty doorway.,212.2,110.1,354.3
+F963,matter,Show a dust devil shifting a pile of fallen leaves.,127.4,95.5,237.6
+F964,flexible,Show a fishing net spreading in midair.,108.1,89.7,242.7
+F965,agents life,Show a giraffe reaching for the highest leaves.,124.7,89.2,247.9
+F966,mechanics,Show a portable folding table locking its crossed legs.,129.6,90.6,231.6
+F967,light material,Show a mirror on a hinge revealing a vase hidden from direct view.,198.7,104.7,305.7
+F968,matter,Show a cluster of soap bubbles joining at a foam boundary.,109.7,,
+F969,flexible,Show a leaf bending as a drop rolls toward its tip.,,79.8,252.2
+F970,agents life,Show a kangaroo hopping over a low branch.,149.4,91.3,276.2
+F971,mechanics,Show a wheelbarrow tipping a log onto the ground.,156.1,90.9,
+F972,light material,Show a translucent seashell glowing as a torch passes behind it.,149.1,94.0,237.5
+F973,matter,Show a snowball breaking apart on a brick wall.,117.3,86.5,254.9
+F974,flexible,Show a canopy of linked paper lanterns swaying in a draft.,239.6,87.8,699.9
+F975,agents life,Show a starling ruffling its feathers.,186.6,87.7,
+F976,mechanics,Show a pinball bumper bouncing a metal ball toward a rail.,139.4,114.3,283.6
+F977,light material,Show a satin cushion dimple catching the light as it lifts.,,99.8,302.1
+F978,matter,Show small shards scattering from a broken ice sheet.,103.6,100.6,398.1
+F979,flexible,Show a silk scarf sliding through a narrow ring.,224.1,111.9,227.5
+F980,agents life,Show a dachshund shaking water from its ears.,147.8,104.3,251.4
+F981,mechanics,Show a steel turnbuckle drawing two anchors closer.,121.3,94.5,244.0
+F982,light material,Show a matte sphere rolling between two colored bounce cards.,104.8,82.8,283.8
+F983,matter,Show a candle wick drowning in a pool of liquid wax.,137.6,84.7,276.2
+F984,flexible,Show a small inflatable raft sagging as the valve opens.,140.8,,239.8
+F985,agents life,Show a bee crawling into a bell-shaped blossom.,110.1,102.8,333.2
+F986,mechanics,Show a train wheel connecting rod making one complete revolution.,150.6,96.5,278.9
+F987,light material,Show a revolving wheel of tinted glass changing the color of a white bust.,108.8,104.7,292.6
+F988,matter,Show a narrow waterfall separating into ribbons on a ledge.,162.8,101.9,384.3
+F989,flexible,Show a rubber hose buckling as its ends are pushed together.,,80.8,257.7
+F990,agents life,Show a mouse balancing on a reed.,140.9,100.2,211.9
+F991,mechanics,Show a hinged counter flap rising beside a register.,100.6,101.4,288.2
+F992,light material,Show a polished granite counter reflecting a swinging pendant.,127.7,92.2,265.1
+F993,matter,Show a heavy droplet flattening on a lotus leaf.,98.5,,333.2
+F994,flexible,Show a feather quill bending as it writes a curve.,112.5,91.3,248.0
+F995,agents life,Show a dolphin surfacing beside a boat.,165.4,96.8,274.4
+F996,mechanics,Show a ceramic pestle circling inside a stone mortar.,103.3,85.2,259.8
+F997,light material,Show a cut lemon wedge glowing briefly under a moving backlight.,105.1,85.5,299.7
+F998,matter,Show a pair of liquid colors swirling together on a palette.,138.0,106.1,254.3
+F999,flexible,Show a chain of paper dolls expanding across a desk.,133.3,95.1,244.0
+F1000,agents life,Show a bean sprout shedding its seed coat.,123.8,88.4,
